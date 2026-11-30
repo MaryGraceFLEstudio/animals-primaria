@@ -1,0 +1,3438 @@
+<!DOCTYPE html>
+<html lang="it">
+<head><script type='text/javascript' nonce='MAKB3zOE5MYwsdQ7lhtuRw==' src='https://contribution.usercontent.google.com/TQ_eavboT8iV284ELgTmEzadjDIFTlSfH_fFgFX5-ayYdaZ2zsQp3ncmHFNk3BmrtMR-WhPimwl8CrsxOj101pRdCoSEj1v5FJcG22Z22fX6-zXo1PW7cMTegc3yslk1uoCeDB5Gz_nCItjn0NDF4LfRnUuqiuLHssADYqf71MXLrRVXCGsynOdWrPAR4LTb-4tkypwblnVy8G-F0E938NyY4HHrJFoqfo-0vpbSOpDyCvqEEEYCAoFPxaVjT83QshtFVb3LlmHq8QXx8FokBHAvUx-MZrYIz-CV9uhhpXqgwoAb3obP_fJqnwHGqIzcf043hQDEw7V6DZx3QqT0XokaqR7WuQu-Wok6VkO0pGwkeISb7DozZk504HaLtGtrfhxfsI5JkXuLtxGACIRL23N7IcJomX7qoxyAkAfJx9WRMsNmJKjYNYvgbl7jwPL0LHn69dHHmO2hqAY-eQOCd5yxXC8mvgloQDeMQ3-E9ZuEwL-wPKyjPK8yS5IFOzyvlPJE7KT-I9LaFCmZByIC_TwsQXkQibqqRnvJldz_prHcPPHbKLs8_qEqkL1T4bNb9-SB4PI-auoAXfAKynwlQiIEH0o58oBNtJoEIp_63CGoIEgOTo-hDveqDdLbG2S78fmImbp0U2KX4j6pcXofsi9p2RO0i1JA7upWe2ZJCmBtde8xrGlFZjE1Ka2AHVbTy8fL5yVc4ngXJKR6owBaneudO73tNxsX-v7tgWWpLe-LhedKne6FEVYsUQ'></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="sticker">
+  <title>Piccolo Zoo — Impara gli Animali in Inglese</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Sticker style palette and tokens */
+      --background: #fef7ff;
+      --surface-container-low: #ffffff;
+      --surface-container: #f8eef8;
+      --surface-container-high: #f2e8f2;
+
+      --on-surface: #2e1a28;
+      --on-surface-variant: #604868;
+
+      --outline: #907898;
+      --outline-variant: #dcc8e0;
+
+      --primary: #c2207f;
+      --on-primary: #ffffff;
+      --primary-container: #f080c0;
+      --on-primary-container: #2e1a28;
+      --secondary: #7c52aa;
+      --tertiary: #0096cc;
+      --error: #c53030;
+      --on-error: #ffffff;
+
+      --data-1: #c2207f;
+      --data-2: #7c52aa;
+      --data-3: #0096cc;
+      --data-4: #d96a00;
+      --data-context: #c8b8d0;
+
+      --font-headline: 'DM Sans', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --font-label: 'DM Sans', sans-serif;
+
+      --rounded: 1rem;
+      --rounded-lg: 2rem;
+      --rounded-full: 9999px;
+
+      --shadow-pink: 0 4px 16px rgb(224 64 160 / 0.2);
+      --shadow-pink-deep: 0 10px 28px rgb(224 64 160 / 0.32);
+      --shadow-grape: 0 4px 16px rgb(124 82 170 / 0.2);
+      --shadow-grape-deep: 0 10px 28px rgb(124 82 170 / 0.3);
+      --shadow-sky: 0 4px 16px rgb(0 150 204 / 0.2);
+      --shadow-sky-deep: 0 10px 28px rgb(0 150 204 / 0.28);
+      --shadow-positive: 0 4px 16px rgb(21 128 61 / 0.2);
+      --shadow-gold: 0 6px 20px rgb(217 106 0 / 0.22);
+      --pop-scale: scale(1.03);
+      --lift: translateY(-4px);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      /* 2. Shared foundation tokens */
+      --positive: #15803d;
+      --positive-container: #dcfce7;
+      --warning: #b45309;
+      --warning-container: #fef3c7;
+      --error-container: #fee2e2;
+      --focus: #c2207f;
+
+      /* Type scale (tool / kid-friendly legibility) */
+      --display-size: clamp(2.125rem, 1.4rem + 2.6vw, 3.25rem);
+      --headline-size: clamp(1.5rem, 1.2rem + 1.1vw, 2rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.4vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+
+      /* 3. Kawaii 3D-figurative pastel tokens for SVG illustrations */
+      --kawaii-ink: #2e1a28;
+      --kawaii-white: #ffffff;
+      --kawaii-cream: #fff6e9;
+      --kawaii-blush: #ff9ec4;
+      --kawaii-pink: #ffb8d9;
+      --kawaii-peach: #ffbe8f;
+      --kawaii-orange: #ff944d;
+      --kawaii-butter: #ffe478;
+      --kawaii-gold: #f5b935;
+      --kawaii-brown-light: #d69c6d;
+      --kawaii-brown: #9c6644;
+      --kawaii-brown-dark: #6f452c;
+      --kawaii-green-light: #a7e38c;
+      --kawaii-green: #58b86b;
+      --kawaii-green-dark: #2f7d47;
+      --kawaii-sky: #7dd3fc;
+      --kawaii-blue: #38a3e0;
+      --kawaii-navy: #266094;
+      --kawaii-grey-light: #d8dee8;
+      --kawaii-grey: #9aa5b8;
+      --kawaii-grey-dark: #5c667a;
+      --kawaii-lavender: #d6b8ff;
+      --kawaii-grape: #9368c9;
+      --kawaii-red: #f05a5a;
+      --kawaii-mint-soft: #e6fbef;
+      --kawaii-sky-soft: #e4f6ff;
+      --kawaii-butter-soft: #fff8d6;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-2xl);
+      padding: var(--space-lg);
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Confetti canvas overlay */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* Typography helpers */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+    }
+
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: var(--display-size);
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: var(--on-surface);
+      margin: var(--space-sm) 0 var(--space-md);
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm);
+    }
+
+    .display em,
+    .section-title em {
+      font-style: normal;
+      color: var(--primary);
+    }
+
+    .section-lede {
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      margin: 0 0 var(--space-lg);
+    }
+
+    .subhead {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      letter-spacing: -0.015em;
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+    }
+
+    .stat-num {
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    /* Buttons & Pills */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid transparent;
+      font-weight: 700;
+      font-size: var(--body-size);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  background-color var(--dur-short) var(--ease-out);
+      user-select: none;
+    }
+
+    .btn:hover:not(:disabled) { transform: var(--pop-scale); }
+    .btn:active:not(:disabled) { transform: scale(0.97); }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-pink);
+    }
+    .btn-primary:hover:not(:disabled) { box-shadow: var(--shadow-pink-deep); }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-grape);
+    }
+    .btn-secondary:hover:not(:disabled) { box-shadow: var(--shadow-grape-deep); }
+
+    .btn-soft {
+      background: var(--surface-container-low);
+      color: var(--primary);
+      border-color: var(--outline-variant);
+      box-shadow: var(--shadow-pink);
+    }
+    .btn-soft:hover:not(:disabled) {
+      background: var(--surface-container);
+      box-shadow: var(--shadow-pink-deep);
+    }
+
+    .btn-positive {
+      background: var(--positive);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-positive);
+    }
+
+    .btn-quiet {
+      background: transparent;
+      color: var(--primary);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .btn-quiet:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+
+    .btn-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      font-size: 0.9375rem;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-short) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+    .chip:hover {
+      transform: var(--pop-scale);
+      background: var(--surface-container);
+    }
+    .chip[aria-pressed="true"],
+    .chip.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+
+    .tag-grape {
+      display: inline-flex;
+      align-items: center;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--secondary);
+      color: var(--secondary);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-lg);
+    }
+    .card-sky { box-shadow: var(--shadow-sky); }
+    .card-grape { box-shadow: var(--shadow-grape); }
+
+    /* Section 1: Hero & Welcome Hub */
+    .hero-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-xl);
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: center;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+    }
+
+    .hub-right {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .mascot-stage {
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      box-shadow: var(--shadow-sky);
+    }
+
+    .mascot-avatar {
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-full);
+      padding: var(--space-xs);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .mascot-speech {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .hub-stats-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+      box-shadow: var(--shadow-grape);
+    }
+
+    .hub-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .score-cluster {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+
+    .score-big {
+      font-size: 2.25rem;
+      line-height: 1;
+      color: var(--primary);
+    }
+
+    .progress-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .progress-item {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .progress-label-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+
+    .progress-track {
+      height: 12px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--tertiary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-long) var(--ease-bounce);
+    }
+
+    .progress-fill.pink { background: var(--primary); }
+    .progress-fill.grape { background: var(--secondary); }
+
+    /* Inputs & labels */
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+
+    .pill-input {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 600;
+      width: 100%;
+      transition: border-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .pill-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-container);
+    }
+
+    /* Section 2: Explorer Zoo Flashcards */
+    .explorer-controls {
+      display: grid;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+
+    .controls-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-md);
+    }
+
+    .search-box {
+      flex: 1 1 260px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .flashcard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .flashcard-wrap {
+      container-type: inline-size;
+      perspective: 1000px;
+      min-height: 295px;
+    }
+
+    .flashcard {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 295px;
+      transform-style: preserve-3d;
+      transition: transform var(--dur-long) var(--ease-bounce);
+      cursor: pointer;
+      border-radius: var(--rounded);
+    }
+
+    .flashcard-wrap:nth-child(3n+1) .flashcard-face { box-shadow: var(--shadow-pink); }
+    .flashcard-wrap:nth-child(3n+2) .flashcard-face { box-shadow: var(--shadow-sky); }
+    .flashcard-wrap:nth-child(3n+3) .flashcard-face { box-shadow: var(--shadow-grape); }
+
+    .flashcard:hover {
+      transform: var(--lift);
+    }
+
+    .flashcard.is-flipped {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+    }
+
+    .flashcard-back {
+      transform: rotateY(180deg);
+      background: var(--surface-container);
+    }
+
+    .flashcard.is-learned .flashcard-front {
+      outline: 3px solid var(--positive);
+      outline-offset: -3px;
+    }
+
+    .card-top-meta {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .animal-bubble {
+      width: 112px;
+      height: 112px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-sm);
+    }
+
+    .animal-bubble.sky { background: var(--kawaii-sky-soft); }
+    .animal-bubble.mint { background: var(--kawaii-mint-soft); }
+    .animal-bubble.butter { background: var(--kawaii-butter-soft); }
+
+    .animal-word-en {
+      font-size: 1.5rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0 0;
+    }
+
+    .animal-word-it {
+      font-size: 1.625rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+      margin: 0;
+    }
+
+    .riddle-mini {
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+      margin: var(--space-xs) 0;
+      line-height: 1.4;
+    }
+
+    .card-bottom-actions {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .icon-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-width: 44px;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--secondary);
+      font-weight: 700;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-micro) var(--ease-out);
+    }
+    .icon-pill-btn:hover {
+      transform: var(--pop-scale);
+      background: var(--surface-container);
+    }
+
+    .learned-pill-btn {
+      flex: 1;
+      min-height: 44px;
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 0.875rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-sm);
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .learned-pill-btn:hover { transform: var(--pop-scale); }
+    .learned-pill-btn.active {
+      background: var(--positive);
+      border-color: var(--positive);
+      color: var(--on-primary);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: var(--space-xl);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-grape);
+    }
+
+    /* Section 3: Piccolo Zoo Exercises */
+    .segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      background: var(--surface-container-high);
+      padding: var(--space-xs);
+      border-radius: var(--rounded-full);
+      margin-bottom: var(--space-lg);
+    }
+
+    .segmented-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: none;
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-out),
+                  color var(--dur-short) var(--ease-out),
+                  transform var(--dur-short) var(--ease-bounce);
+    }
+    .segmented-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .quiz-stage {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-sky);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .quiz-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .riddle-prompt-box {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+      text-align: center;
+    }
+
+    .riddle-sentence {
+      font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem);
+      font-weight: 800;
+      color: var(--on-surface);
+      line-height: 1.35;
+      margin: 0;
+    }
+
+    .blank-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 120px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      border: 2px dashed var(--primary);
+      color: var(--primary);
+      font-weight: 900;
+      margin: 0 var(--space-xs);
+    }
+    .blank-pill.solved {
+      border-style: solid;
+      border-color: var(--positive);
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+
+    .quiz-options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .option-card-btn {
+      background: var(--surface-container-low);
+      border: 2px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      cursor: pointer;
+      text-align: left;
+      box-shadow: var(--shadow-pink);
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-short) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+    .option-card-btn:hover:not(:disabled) {
+      transform: var(--lift);
+      box-shadow: var(--shadow-pink-deep);
+    }
+    .option-card-btn:disabled {
+      cursor: default;
+    }
+    .option-card-btn.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      box-shadow: var(--shadow-positive);
+    }
+    .option-card-btn.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+    }
+
+    .option-mini-svg {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+    }
+
+    .option-label-wrap {
+      display: grid;
+      gap: 2px;
+    }
+    .option-word {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--on-surface);
+      text-transform: capitalize;
+    }
+    .option-sub {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      font-weight: 600;
+    }
+
+    .feedback-banner {
+      border-radius: var(--rounded-full);
+      padding: var(--space-sm) var(--space-lg);
+      font-weight: 700;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .feedback-banner.success {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+    .feedback-banner.warning {
+      background: var(--warning-container);
+      color: var(--warning);
+    }
+
+    /* Drag & Drop / Tap-to-place mode */
+    .dnd-sets-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      min-height: 72px;
+      align-items: center;
+    }
+
+    .word-sticker {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-lg);
+      border-radius: var(--rounded-full);
+      background: var(--secondary);
+      color: var(--on-primary);
+      border: 2px solid transparent;
+      font-weight: 800;
+      font-size: 1.0625rem;
+      cursor: grab;
+      box-shadow: var(--shadow-grape);
+      transition: transform var(--dur-short) var(--ease-bounce), box-shadow var(--dur-short) var(--ease-out);
+      user-select: none;
+    }
+    .word-sticker:hover { transform: var(--pop-scale); }
+    .word-sticker.selected {
+      background: var(--primary);
+      box-shadow: var(--shadow-pink-deep);
+      transform: var(--pop-scale);
+    }
+    .word-sticker.used {
+      opacity: 0.38;
+      cursor: default;
+      box-shadow: none;
+    }
+
+    .dnd-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .dnd-row {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .dnd-row.correct { background: var(--positive-container); }
+    .dnd-row.wrong { background: var(--error-container); }
+
+    .dnd-sentence {
+      font-weight: 700;
+      font-size: 1.0625rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .drop-slot {
+      min-width: 124px;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px dashed var(--secondary);
+      background: var(--surface-container-low);
+      color: var(--secondary);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-short) var(--ease-bounce);
+    }
+    .drop-slot.drag-over {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+      transform: var(--pop-scale);
+    }
+    .drop-slot.filled {
+      border-style: solid;
+      background: var(--surface-container-low);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    /* Section 4: Memory Match Game */
+    .memory-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-grape);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .memory-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    .memory-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+
+    .memory-grid.cols-5 {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .mem-card-wrap {
+      perspective: 900px;
+      min-height: 138px;
+    }
+
+    .mem-card {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 138px;
+      transform-style: preserve-3d;
+      transition: transform var(--dur-long) var(--ease-bounce);
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+    .mem-card:hover:not(.matched):not(.flipped) { transform: var(--lift); }
+    .mem-card.flipped,
+    .mem-card.matched {
+      transform: rotateY(180deg);
+    }
+
+    .mem-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: var(--rounded);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-sm);
+      text-align: center;
+      gap: var(--space-xs);
+    }
+
+    .mem-back {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .mem-front {
+      transform: rotateY(180deg);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      box-shadow: var(--shadow-sky);
+      border: 2px solid var(--outline-variant);
+    }
+
+    .mem-card.matched .mem-front {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      box-shadow: var(--shadow-positive);
+    }
+
+    .mem-lang-tag {
+      font-size: var(--label-size);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--secondary);
+    }
+
+    .mem-word {
+      font-size: 1.125rem;
+      font-weight: 900;
+      color: var(--on-surface);
+      word-break: break-word;
+    }
+
+    /* Section 5: Reward & Diploma */
+    .diploma-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .trophy-list {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .trophy-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      opacity: 0.65;
+      transition: transform var(--dur-short) var(--ease-bounce), opacity var(--dur-short) var(--ease-out);
+    }
+    .trophy-item.unlocked {
+      opacity: 1;
+      background: var(--surface-container-low);
+      box-shadow: var(--shadow-pink);
+      border: 2px solid var(--primary-container);
+    }
+
+    .trophy-icon-wrap {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-high);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .trophy-item.unlocked .trophy-icon-wrap {
+      background: var(--primary-container);
+    }
+
+    .diploma-builder {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .diploma-inputs-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: end;
+    }
+
+    .certificate-frame {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      border: 4px solid var(--primary-container);
+      box-shadow: var(--shadow-pink-deep);
+      padding: var(--space-xl);
+      text-align: center;
+      display: grid;
+      gap: var(--space-md);
+      position: relative;
+    }
+
+    .cert-header-badges {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    .cert-student-name {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.5rem);
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      margin: var(--space-xs) 0;
+    }
+
+    .cert-stats-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--space-sm);
+    }
+
+    .diploma-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .inline-status {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: var(--positive);
+    }
+
+    .page-footer {
+      text-align: center;
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+      padding: var(--space-lg) 0 var(--space-xl);
+    }
+
+    /* Responsive adjustments */
+    @container (max-width: 210px) {
+      .animal-bubble { width: 88px; height: 88px; }
+      .animal-word-en { font-size: 1.25rem; }
+    }
+
+    @media (max-width: 900px) {
+      .hero-panel {
+        grid-template-columns: 1fr;
+      }
+      .diploma-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-xl);
+      }
+      .hero-panel,
+      .quiz-stage,
+      .memory-panel,
+      .certificate-frame {
+        padding: var(--space-lg);
+      }
+      .memory-grid,
+      .memory-grid.cols-5 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .diploma-inputs-row {
+        grid-template-columns: 1fr;
+      }
+      .mascot-stage {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <main class="page-grid">
+    <!-- 1. HERO & WELCOME HUB -->
+    <section id="hub" class="hero-panel" aria-labelledby="hero-heading">
+      <div>
+        <span class="kicker">Inglese · Classe 3ª Elementare</span>
+        <h1 id="hero-heading" class="display">Impara gli <em>animali</em> giocando!</h1>
+        <p class="section-lede">
+          Esplora lo zoo delle parole con 30 amici domestici e selvatici, risolvi gli indovinelli di Piccolo Zoo, gioca a Memory e conquista il tuo diploma di Super Animal Expert.
+        </p>
+        <div class="hero-actions">
+          <a href="#explorer" class="btn btn-primary">
+            <i data-lucide="sparkles" width="20" height="20" aria-hidden="true"></i>
+            Esplora le 30 Flashcard
+          </a>
+          <a href="#piccolo-zoo" class="btn btn-secondary">
+            <i data-lucide="puzzle" width="20" height="20" aria-hidden="true"></i>
+            Indovinelli Piccolo Zoo
+          </a>
+          <a href="#memory" class="btn btn-soft">
+            <i data-lucide="grid-2x2" width="20" height="20" aria-hidden="true"></i>
+            Gioca a Memory
+          </a>
+          <a href="#diploma" class="btn btn-soft">
+            <i data-lucide="award" width="20" height="20" aria-hidden="true"></i>
+            Il tuo Diploma
+          </a>
+          <button type="button" id="sound-toggle-btn" class="btn btn-quiet" onclick="toggleSound()">
+            <i data-lucide="volume-2" width="20" height="20" aria-hidden="true"></i>
+            <span id="sound-toggle-label">Suoni: Attivi</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hub-right">
+        <div class="mascot-stage">
+          <div id="mascot-container" class="mascot-avatar" aria-hidden="true"></div>
+          <div class="mascot-speech">
+            <span class="tag-grape">Mascotte guida</span>
+            <p class="subhead" style="margin: 0;">Ciao! Sono Pippo il Cucciolo!</p>
+            <p id="mascot-tip" style="margin: 0; color: var(--on-surface-variant); font-size: 0.9375rem;">
+              Inizia dalle flashcard oppure prova subito un indovinello per guadagnare le tue prime stelle!
+            </p>
+          </div>
+        </div>
+
+        <div class="hub-stats-card">
+          <div class="hub-top-row">
+            <div class="score-cluster">
+              <span id="total-score" class="stat-num score-big">0</span>
+              <span style="font-weight: 700; color: var(--on-surface-variant);">Punti Stella</span>
+            </div>
+            <span id="rank-badge" class="badge-pill">
+              <i data-lucide="star" width="16" height="16" aria-hidden="true"></i>
+              <span id="rank-label">Esploratore Curioso</span>
+            </span>
+          </div>
+
+          <div class="progress-list">
+            <div class="progress-item">
+              <div class="progress-label-row">
+                <span>Flashcard imparate</span>
+                <span id="prog-cards-text" class="stat-num">0 / 30</span>
+              </div>
+              <div class="progress-track">
+                <div id="prog-cards-bar" class="progress-fill pink"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-label-row">
+                <span>Indovinelli Piccolo Zoo</span>
+                <span id="prog-riddles-text" class="stat-num">0 / 30</span>
+              </div>
+              <div class="progress-track">
+                <div id="prog-riddles-bar" class="progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-label-row">
+                <span>Partite Memory vinte</span>
+                <span id="prog-memory-text" class="stat-num">0</span>
+              </div>
+              <div class="progress-track">
+                <div id="prog-memory-bar" class="progress-fill grape"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EXPLORER ZOO (30 FLASHCARDS) -->
+    <section id="explorer" aria-labelledby="explorer-heading">
+      <h2 id="explorer-heading" class="section-title">Explorer Zoo: 30 carte <em>magiche</em></h2>
+      <p class="section-lede">
+        Tocca ogni carta per girarla e scoprire la parola in italiano. Ascolta la pronuncia inglese e premi “Imparato!” quando la ricordi bene.
+      </p>
+
+      <div class="explorer-controls card card-sky">
+        <div class="controls-top-row">
+          <div class="field-group search-box">
+            <label for="zoo-search" class="field-label">Cerca un animale (inglese o italiano)</label>
+            <input id="zoo-search" type="search" class="pill-input" placeholder="Esempio: lion oppure leone" oninput="handleZooSearch(this.value)">
+          </div>
+          <button type="button" class="btn btn-soft btn-sm" onclick="flipAllCards(true)">
+            <i data-lucide="rotate-cw" width="18" height="18" aria-hidden="true"></i>
+            Mostra tutto in italiano
+          </button>
+          <button type="button" class="btn btn-soft btn-sm" onclick="flipAllCards(false)">
+            <i data-lucide="eye" width="18" height="18" aria-hidden="true"></i>
+            Torna all’inglese
+          </button>
+        </div>
+
+        <div class="filter-pills" role="group" aria-label="Filtra animali per ambiente">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true" onclick="setZooFilter(&#39;all&#39;, this)">Tutti (30)</button>
+          <button type="button" class="chip" data-filter="casa" aria-pressed="false" onclick="setZooFilter(&#39;casa&#39;, this)">Casa &amp; Cortile (8)</button>
+          <button type="button" class="chip" data-filter="fattoria" aria-pressed="false" onclick="setZooFilter(&#39;fattoria&#39;, this)">Fattoria &amp; Stagno (7)</button>
+          <button type="button" class="chip" data-filter="selvatici" aria-pressed="false" onclick="setZooFilter(&#39;selvatici&#39;, this)">Giungla &amp; Bosco (11)</button>
+          <button type="button" class="chip" data-filter="mare" aria-pressed="false" onclick="setZooFilter(&#39;mare&#39;, this)">Mare &amp; Cielo (4)</button>
+          <button type="button" class="chip" data-filter="unlearned" aria-pressed="false" onclick="setZooFilter(&#39;unlearned&#39;, this)">Ancora da imparare</button>
+        </div>
+      </div>
+
+      <div id="flashcard-grid" class="flashcard-grid"></div>
+    </section>
+
+    <!-- 3. ESERCIZI "PICCOLO ZOO" -->
+    <section id="piccolo-zoo" aria-labelledby="piccolo-heading">
+      <h2 id="piccolo-heading" class="section-title">Esercizi <em>Piccolo Zoo</em></h2>
+      <p class="section-lede">
+        Leggi gli indovinelli in inglese e scopri qual è l’animale misterioso! Puoi scegliere la risposta giusta oppure trascinare le parole negli spazi vuoti.
+      </p>
+
+      <div class="segmented" role="tablist" aria-label="Modalità esercizio Piccolo Zoo">
+        <button type="button" id="tab-quiz-btn" class="segmented-btn" role="tab" aria-selected="true" onclick="switchZooMode(&#39;quiz&#39;)">
+          Scelta Multipla (1 indovinello)
+        </button>
+        <button type="button" id="tab-dnd-btn" class="segmented-btn" role="tab" aria-selected="false" onclick="switchZooMode(&#39;dnd&#39;)">
+          Trascina e Completa (5 alla volta)
+        </button>
+      </div>
+
+      <!-- Mode A: Multiple Choice -->
+      <div id="mode-quiz" class="quiz-stage">
+        <div class="quiz-header-row">
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center;">
+            <span id="quiz-counter" class="badge-pill">Indovinello 1 di 30</span>
+            <span id="quiz-streak-pill" class="tag-grape">Serie: 0</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm);">
+            <button type="button" id="quiz-unsolved-toggle" class="chip" aria-pressed="false" onclick="toggleUnsolvedOnly()">
+              Solo quelli da risolvere
+            </button>
+            <button type="button" class="btn btn-soft btn-sm" onclick="prevRiddle()">← Precedente</button>
+            <button type="button" class="btn btn-soft btn-sm" onclick="nextRiddle()">Successivo →</button>
+          </div>
+        </div>
+
+        <div class="riddle-prompt-box">
+          <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: var(--space-sm);">
+            <button type="button" class="btn btn-soft btn-sm" onclick="speakCurrentRiddle()">
+              <i data-lucide="volume-2" width="18" height="18" aria-hidden="true"></i>
+              Ascolta la frase
+            </button>
+            <button type="button" id="hint-toggle-btn" class="btn btn-quiet btn-sm" onclick="toggleRiddleHint()">
+              <i data-lucide="lightbulb" width="18" height="18" aria-hidden="true"></i>
+              Aiuto in italiano
+            </button>
+          </div>
+          <p id="riddle-text" class="riddle-sentence"></p>
+          <p id="riddle-hint-text" style="margin: 0; color: var(--secondary); font-weight: 700; display: none;"></p>
+        </div>
+
+        <div id="quiz-options" class="quiz-options-grid"></div>
+        <div id="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <!-- Mode B: Drag & Drop / Tap-to-Place -->
+      <div id="mode-dnd" class="quiz-stage" style="display: none;">
+        <div class="quiz-header-row">
+          <div>
+            <p class="subhead" style="margin: 0;">Trascina una parola inglese nello spazio giusto (oppure tocca la parola e poi lo spazio!)</p>
+          </div>
+          <div class="dnd-sets-row" id="dnd-set-buttons"></div>
+        </div>
+
+        <div>
+          <p class="field-label" style="margin: 0 0 var(--space-xs);">Parole disponibili</p>
+          <div id="dnd-word-bank" class="word-bank"></div>
+        </div>
+
+        <div id="dnd-sentences" class="dnd-list"></div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center;">
+          <button type="button" class="btn btn-primary" onclick="checkDndAnswers()">
+            <i data-lucide="check-circle-2" width="20" height="20" aria-hidden="true"></i>
+            Controlla risposte
+          </button>
+          <button type="button" class="btn btn-soft" onclick="resetDndSet()">
+            <i data-lucide="rotate-ccw" width="18" height="18" aria-hidden="true"></i>
+            Svuota caselle
+          </button>
+          <span id="dnd-feedback" class="inline-status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MEMORY MATCH GAME -->
+    <section id="memory" aria-labelledby="memory-heading">
+      <h2 id="memory-heading" class="section-title">Memory Match: <em>Inglese</em> e Italiano</h2>
+      <p class="section-lede">
+        Gira due carte alla volta e abbina il nome inglese con la sua traduzione illustrata in italiano!
+      </p>
+
+      <div class="memory-panel">
+        <div class="memory-toolbar">
+          <div class="filter-pills" role="group" aria-label="Difficoltà Memory">
+            <button type="button" class="chip active" data-pairs="6" aria-pressed="true" onclick="startMemoryGame(6, this)">Facile (6 coppie)</button>
+            <button type="button" class="chip" data-pairs="8" aria-pressed="false" onclick="startMemoryGame(8, this)">Medio (8 coppie)</button>
+            <button type="button" class="chip" data-pairs="10" aria-pressed="false" onclick="startMemoryGame(10, this)">Super (10 coppie)</button>
+          </div>
+
+          <div class="memory-stats">
+            <span class="badge-pill">Mosse: <span id="mem-moves" class="stat-num">0</span></span>
+            <span class="tag-grape">Coppie: <span id="mem-matched" class="stat-num">0</span> / <span id="mem-total" class="stat-num">6</span></span>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="restartCurrentMemory()">
+              <i data-lucide="shuffle" width="18" height="18" aria-hidden="true"></i>
+              Nuova partita
+            </button>
+          </div>
+        </div>
+
+        <div id="memory-grid" class="memory-grid"></div>
+        <div id="memory-feedback" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 5. REWARD & DIPLOMA -->
+    <section id="diploma" aria-labelledby="diploma-heading">
+      <h2 id="diploma-heading" class="section-title">Il tuo <em>Diploma</em> di Super Animal Expert</h2>
+      <p class="section-lede">
+        Raccogli tutti i trofei, scrivi il tuo nome e scarica il certificato ufficiale della tua classe!
+      </p>
+
+      <div class="diploma-layout">
+        <div class="card card-grape trophy-list" aria-label="Bacheca trofei">
+          <h3 class="subhead">Bacheca dei Trofei</h3>
+
+          <div id="trophy-explorer" class="trophy-item">
+            <div class="trophy-icon-wrap" aria-hidden="true">
+              <i data-lucide="compass" width="28" height="28"></i>
+            </div>
+            <div>
+              <p style="margin: 0; font-weight: 800;">Esploratore dello Zoo</p>
+              <p style="margin: 0; font-size: 0.875rem; color: var(--on-surface-variant);">Impara almeno 10 animali nelle flashcard.</p>
+            </div>
+          </div>
+
+          <div id="trophy-flashcards" class="trophy-item">
+            <div class="trophy-icon-wrap" aria-hidden="true">
+              <i data-lucide="book-open-check" width="28" height="28"></i>
+            </div>
+            <div>
+              <p style="margin: 0; font-weight: 800;">Maestro delle 30 Carte</p>
+              <p style="margin: 0; font-size: 0.875rem; color: var(--on-surface-variant);">Segna tutti i 30 animali come imparati.</p>
+            </div>
+          </div>
+
+          <div id="trophy-riddles" class="trophy-item">
+            <div class="trophy-icon-wrap" aria-hidden="true">
+              <i data-lucide="sparkles" width="28" height="28"></i>
+            </div>
+            <div>
+              <p style="margin: 0; font-weight: 800;">Campione Piccolo Zoo</p>
+              <p style="margin: 0; font-size: 0.875rem; color: var(--on-surface-variant);">Risolvi almeno 15 indovinelli in inglese.</p>
+            </div>
+          </div>
+
+          <div id="trophy-expert" class="trophy-item">
+            <div class="trophy-icon-wrap" aria-hidden="true">
+              <i data-lucide="crown" width="28" height="28"></i>
+            </div>
+            <div>
+              <p style="margin: 0; font-weight: 800;">Super Animal Expert</p>
+              <p style="margin: 0; font-size: 0.875rem; color: var(--on-surface-variant);">Vinci almeno 1 Memory e raggiungi 250 Punti Stella!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card diploma-builder">
+          <div class="diploma-inputs-row">
+            <div class="field-group">
+              <label for="student-name" class="field-label">Il tuo nome per il diploma</label>
+              <input id="student-name" type="text" class="pill-input" placeholder="Scrivi qui il tuo nome" maxlength="36" oninput="updateStudentInfo()">
+            </div>
+            <div class="field-group">
+              <label for="student-class" class="field-label">La tua classe</label>
+              <input id="student-class" type="text" class="pill-input" placeholder="3ª Elementare" maxlength="24" oninput="updateStudentInfo()">
+            </div>
+          </div>
+
+          <div class="certificate-frame" id="certificate-preview">
+            <div class="cert-header-badges" aria-hidden="true">
+              <div id="cert-badge-left" style="width: 56px; height: 56px;"></div>
+              <span class="kicker">Certificato Ufficiale · Piccolo Zoo</span>
+              <div id="cert-badge-right" style="width: 56px; height: 56px;"></div>
+            </div>
+
+            <h3 class="subhead" style="margin: 0;">Si attesta con gioia che</h3>
+            <p id="cert-name-display" class="cert-student-name">Piccolo Esploratore</p>
+            <p style="margin: 0; color: var(--on-surface-variant); font-weight: 600;">
+              della classe <strong id="cert-class-display">3ª Elementare</strong> ha conquistato il titolo di
+            </p>
+            <div>
+              <span id="cert-rank-display" class="badge-pill" style="font-size: 1.125rem; padding: var(--space-sm) var(--space-lg);">Esploratore Curioso</span>
+            </div>
+
+            <div class="cert-stats-pills">
+              <span class="tag-grape"><span id="cert-cards-stat">0</span>/30 Animali</span>
+              <span class="tag-grape"><span id="cert-riddles-stat">0</span>/30 Indovinelli</span>
+              <span class="tag-grape"><span id="cert-memory-stat">0</span> Memory vinti</span>
+              <span class="tag-grape"><span id="cert-score-stat">0</span> Punti Stella</span>
+            </div>
+
+            <p style="margin: 0; font-size: 0.875rem; color: var(--on-surface-variant);">
+              Rilasciato il 30 Novembre 2026 · Laboratorio di Inglese
+            </p>
+          </div>
+
+          <div class="diploma-actions">
+            <button type="button" class="btn btn-primary" onclick="downloadDiplomaPng()">
+              <i data-lucide="download" width="20" height="20" aria-hidden="true"></i>
+              Scarica il Diploma (PNG)
+            </button>
+            <button type="button" id="reset-progress-btn" class="btn btn-quiet" onclick="handleResetProgress(this)">
+              <i data-lucide="trash-2" width="18" height="18" aria-hidden="true"></i>
+              Ricomincia da capo
+            </button>
+            <span id="diploma-status" class="inline-status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      Contenuti basati sulle schede didattiche “Animali Domestici e Selvatici” e “Piccolo Zoo”.
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+
+  <script>
+    /* =========================================================================
+       DATA: 30 Animals & 30 Piccolo Zoo Riddles
+       ========================================================================= */
+    const ANIMALS = [
+      {
+        id: `dog`,
+        en: `Dog`,
+        it: `Cane`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ says "woof".`,
+        hintIt: `Dice "bau" (woof).`,
+        bg: `butter`
+      },
+      {
+        id: `cat`,
+        en: `Cat`,
+        it: `Gatto`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ drinks milk.`,
+        hintIt: `Beve il latte.`,
+        bg: `pink`
+      },
+      {
+        id: `mouse`,
+        en: `Mouse`,
+        it: `Topo`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ is very small and likes cheese.`,
+        hintIt: `È molto piccolo e gli piace il formaggio.`,
+        bg: `sky`
+      },
+      {
+        id: `rabbit`,
+        en: `Rabbit`,
+        it: `Coniglio`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ has long ears and eats carrots.`,
+        hintIt: `Ha le orecchie lunghe e mangia le carote.`,
+        bg: `mint`
+      },
+      {
+        id: `hamster`,
+        en: `Hamster`,
+        it: `Criceto`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ is small and brown.`,
+        hintIt: `È piccolo e marrone.`,
+        bg: `butter`
+      },
+      {
+        id: `bird`,
+        en: `Bird`,
+        it: `Uccello`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ can fly in the sky.`,
+        hintIt: `Sa volare nel cielo.`,
+        bg: `sky`
+      },
+      {
+        id: `fish`,
+        en: `Fish`,
+        it: `Pesce`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ can swim in the water.`,
+        hintIt: `Sa nuotare nell’acqua.`,
+        bg: `sky`
+      },
+      {
+        id: `turtle`,
+        en: `Turtle`,
+        it: `Tartaruga`,
+        cat: `casa`,
+        catLabel: `Casa & Cortile`,
+        riddle: `The _______ is green and very slow.`,
+        hintIt: `È verde e molto lenta.`,
+        bg: `mint`
+      },
+      {
+        id: `horse`,
+        en: `Horse`,
+        it: `Cavallo`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ is big and can run fast.`,
+        hintIt: `È grande e sa correre veloce.`,
+        bg: `butter`
+      },
+      {
+        id: `cow`,
+        en: `Cow`,
+        it: `Mucca`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ says "moo" and gives milk.`,
+        hintIt: `Dice "muu" e ci dà il latte.`,
+        bg: `mint`
+      },
+      {
+        id: `pig`,
+        en: `Pig`,
+        it: `Maiale`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ is pink and lives on the farm.`,
+        hintIt: `È rosa e vive nella fattoria.`,
+        bg: `pink`
+      },
+      {
+        id: `sheep`,
+        en: `Sheep`,
+        it: `Pecora`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ is white and says "baa".`,
+        hintIt: `È bianca e dice "bee".`,
+        bg: `sky`
+      },
+      {
+        id: `chicken`,
+        en: `Chicken`,
+        it: `Pollo / Gallina`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ is a farm bird and gives eggs.`,
+        hintIt: `È un uccello della fattoria e fa le uova.`,
+        bg: `butter`
+      },
+      {
+        id: `duck`,
+        en: `Duck`,
+        it: `Anatra`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ is yellow and says "quack".`,
+        hintIt: `È gialla e dice "quack".`,
+        bg: `sky`
+      },
+      {
+        id: `frog`,
+        en: `Frog`,
+        it: `Rana`,
+        cat: `fattoria`,
+        catLabel: `Fattoria & Stagno`,
+        riddle: `The _______ is green and can jump.`,
+        hintIt: `È verde e sa saltare.`,
+        bg: `mint`
+      },
+      {
+        id: `lion`,
+        en: `Lion`,
+        it: `Leone`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is the king of the jungle.`,
+        hintIt: `È il re della giungla.`,
+        bg: `butter`
+      },
+      {
+        id: `tiger`,
+        en: `Tiger`,
+        it: `Tigre`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is orange and black.`,
+        hintIt: `È arancione e nera.`,
+        bg: `butter`
+      },
+      {
+        id: `elephant`,
+        en: `Elephant`,
+        it: `Elefante`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is big and grey.`,
+        hintIt: `È grande e grigio.`,
+        bg: `sky`
+      },
+      {
+        id: `giraffe`,
+        en: `Giraffe`,
+        it: `Giraffa`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is yellow and very tall.`,
+        hintIt: `È gialla e altissima.`,
+        bg: `butter`
+      },
+      {
+        id: `monkey`,
+        en: `Monkey`,
+        it: `Scimmia`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ likes bananas.`,
+        hintIt: `Le piacciono le banane.`,
+        bg: `mint`
+      },
+      {
+        id: `zebra`,
+        en: `Zebra`,
+        it: `Zebra`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is black and white.`,
+        hintIt: `È bianca e nera.`,
+        bg: `sky`
+      },
+      {
+        id: `bear`,
+        en: `Bear`,
+        it: `Orso`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is big and brown.`,
+        hintIt: `È grande e marrone.`,
+        bg: `butter`
+      },
+      {
+        id: `wolf`,
+        en: `Wolf`,
+        it: `Lupo`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ looks like a grey dog.`,
+        hintIt: `Assomiglia a un cane grigio.`,
+        bg: `sky`
+      },
+      {
+        id: `fox`,
+        en: `Fox`,
+        it: `Volpe`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is orange and small.`,
+        hintIt: `È arancione e piccola.`,
+        bg: `butter`
+      },
+      {
+        id: `snake`,
+        en: `Snake`,
+        it: `Serpente`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is long and has no legs.`,
+        hintIt: `È lungo e non ha zampe.`,
+        bg: `mint`
+      },
+      {
+        id: `crocodile`,
+        en: `Crocodile`,
+        it: `Coccodrillo`,
+        cat: `selvatici`,
+        catLabel: `Giungla & Bosco`,
+        riddle: `The _______ is green and has big teeth.`,
+        hintIt: `È verde e ha denti grandi.`,
+        bg: `mint`
+      },
+      {
+        id: `shark`,
+        en: `Shark`,
+        it: `Squalo`,
+        cat: `mare`,
+        catLabel: `Mare & Cielo`,
+        riddle: `The _______ is a big grey fish.`,
+        hintIt: `È un grande pesce grigio.`,
+        bg: `sky`
+      },
+      {
+        id: `whale`,
+        en: `Whale`,
+        it: `Balena`,
+        cat: `mare`,
+        catLabel: `Mare & Cielo`,
+        riddle: `The _______ is a very big blue animal in the sea.`,
+        hintIt: `È un grandissimo animale blu del mare.`,
+        bg: `sky`
+      },
+      {
+        id: `dolphin`,
+        en: `Dolphin`,
+        it: `Delfino`,
+        cat: `mare`,
+        catLabel: `Mare & Cielo`,
+        riddle: `The _______ is grey and can jump in the sea.`,
+        hintIt: `È grigio e sa saltare nel mare.`,
+        bg: `sky`
+      },
+      {
+        id: `butterfly`,
+        en: `Butterfly`,
+        it: `Farfalla`,
+        cat: `mare`,
+        catLabel: `Mare & Cielo`,
+        riddle: `The _______ can fly and has many colours.`,
+        hintIt: `Sa volare e ha tanti colori.`,
+        bg: `pink`
+      }
+    ];
+
+    /* =========================================================================
+       KAWAII 3D-FIGURATIVE SVG ILLUSTRATIONS (30 bespoke animals)
+       Uses only CSS variables (--kawaii-*) so zero raw hex colors exist in body
+       ========================================================================= */
+    function kawaiiFace(cx, cy, eyeSep, cheekY, smileType) {
+      const lx = cx - eyeSep;
+      const rx = cx + eyeSep;
+      let mouth = `<path d="M ${cx - 5} ${cheekY} Q ${cx} ${cheekY + 6} ${cx + 5} ${cheekY}" fill="none" stroke="var(--kawaii-ink)" stroke-width="2.4" stroke-linecap="round"/>`;
+      if (smileType === `cat`) {
+        mouth = `<path d="M ${cx - 6} ${cheekY + 1} Q ${cx - 3} ${cheekY + 5} ${cx} ${cheekY + 1} Q ${cx + 3} ${cheekY + 5} ${cx + 6} ${cheekY + 1}" fill="none" stroke="var(--kawaii-ink)" stroke-width="2.2" stroke-linecap="round"/>`;
+      } else if (smileType === `beak`) {
+        mouth = `<polygon points="${cx - 6},${cheekY - 2} ${cx + 6},${cheekY - 2} ${cx},${cheekY + 6}" fill="var(--kawaii-orange)" stroke="var(--kawaii-ink)" stroke-width="1.8" stroke-linejoin="round"/>`;
+      } else if (smileType === `none`) {
+        mouth = ``;
+      }
+      return `
+        <ellipse cx="${lx - 5}" cy="${cheekY}" rx="5" ry="3.2" fill="var(--kawaii-blush)" opacity="0.78"/>
+        <ellipse cx="${rx + 5}" cy="${cheekY}" rx="5" ry="3.2" fill="var(--kawaii-blush)" opacity="0.78"/>
+        <circle cx="${lx}" cy="${cy}" r="4.2" fill="var(--kawaii-ink)"/>
+        <circle cx="${rx}" cy="${cy}" r="4.2" fill="var(--kawaii-ink)"/>
+        <circle cx="${lx - 1.3}" cy="${cy - 1.4}" r="1.5" fill="var(--kawaii-white)"/>
+        <circle cx="${rx - 1.3}" cy="${cy - 1.4}" r="1.5" fill="var(--kawaii-white)"/>
+        ${mouth}
+      `;
+    }
+
+    function getAnimalSvg(id) {
+      const wrapStart = `<svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">`;
+      const wrapEnd = `</svg>`;
+      let art = ``;
+
+      switch (id) {
+        case `dog`:
+          art = `
+            <ellipse cx="26" cy="48" rx="11" ry="20" transform="rotate(14 26 48)" fill="var(--kawaii-brown)"/>
+            <ellipse cx="74" cy="48" rx="11" ry="20" transform="rotate(-14 74 48)" fill="var(--kawaii-brown)"/>
+            <circle cx="50" cy="52" r="28" fill="var(--kawaii-brown-light)"/>
+            <ellipse cx="42" cy="34" rx="10" ry="5" fill="var(--kawaii-cream)" opacity="0.45"/>
+            <ellipse cx="50" cy="61" rx="15" ry="12" fill="var(--kawaii-cream)"/>
+            <ellipse cx="50" cy="55" rx="6" ry="4.5" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 48, 12, 62, `cat`)}
+          `;
+          break;
+        case `cat`:
+          art = `
+            <polygon points="24,42 29,17 44,32" fill="var(--kawaii-peach)" stroke="var(--kawaii-orange)" stroke-width="2" stroke-linejoin="round"/>
+            <polygon points="76,42 71,17 56,32" fill="var(--kawaii-peach)" stroke="var(--kawaii-orange)" stroke-width="2" stroke-linejoin="round"/>
+            <polygon points="28,38 31,23 41,33" fill="var(--kawaii-pink)"/>
+            <polygon points="72,38 69,23 59,33" fill="var(--kawaii-pink)"/>
+            <ellipse cx="50" cy="56" rx="28" ry="25" fill="var(--kawaii-peach)"/>
+            <ellipse cx="42" cy="39" rx="10" ry="5" fill="var(--kawaii-white)" opacity="0.4"/>
+            <polygon points="46,56 54,56 50,60" fill="var(--kawaii-blush)"/>
+            <line x1="16" y1="56" x2="29" y2="58" stroke="var(--kawaii-ink)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="16" y1="63" x2="29" y2="62" stroke="var(--kawaii-ink)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="84" y1="56" x2="71" y2="58" stroke="var(--kawaii-ink)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="84" y1="63" x2="71" y2="62" stroke="var(--kawaii-ink)" stroke-width="2" stroke-linecap="round"/>
+            ${kawaiiFace(50, 50, 12, 61, `cat`)}
+          `;
+          break;
+        case `mouse`:
+          art = `
+            <circle cx="28" cy="32" r="16" fill="var(--kawaii-grey-light)"/>
+            <circle cx="72" cy="32" r="16" fill="var(--kawaii-grey-light)"/>
+            <circle cx="28" cy="32" r="10" fill="var(--kawaii-pink)"/>
+            <circle cx="72" cy="32" r="10" fill="var(--kawaii-pink)"/>
+            <ellipse cx="50" cy="60" rx="25" ry="22" fill="var(--kawaii-grey-light)"/>
+            <circle cx="50" cy="64" r="4.5" fill="var(--kawaii-blush)"/>
+            <line x1="20" y1="62" x2="33" y2="64" stroke="var(--kawaii-ink)" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="80" y1="62" x2="67" y2="64" stroke="var(--kawaii-ink)" stroke-width="1.8" stroke-linecap="round"/>
+            ${kawaiiFace(50, 55, 11, 67, `smile`)}
+          `;
+          break;
+        case `rabbit`:
+          art = `
+            <ellipse cx="37" cy="28" rx="9" ry="22" transform="rotate(-8 37 28)" fill="var(--kawaii-cream)"/>
+            <ellipse cx="63" cy="28" rx="9" ry="22" transform="rotate(8 63 28)" fill="var(--kawaii-cream)"/>
+            <ellipse cx="37" cy="29" rx="4.5" ry="15" transform="rotate(-8 37 29)" fill="var(--kawaii-pink)"/>
+            <ellipse cx="63" cy="29" rx="4.5" ry="15" transform="rotate(8 63 29)" fill="var(--kawaii-pink)"/>
+            <ellipse cx="50" cy="62" rx="26" ry="23" fill="var(--kawaii-cream)"/>
+            <ellipse cx="50" cy="63" rx="4" ry="3" fill="var(--kawaii-blush)"/>
+            ${kawaiiFace(50, 56, 11, 66, `cat`)}
+          `;
+          break;
+        case `hamster`:
+          art = `
+            <circle cx="29" cy="33" r="9" fill="var(--kawaii-brown-light)"/>
+            <circle cx="71" cy="33" r="9" fill="var(--kawaii-brown-light)"/>
+            <circle cx="29" cy="33" r="5" fill="var(--kawaii-pink)"/>
+            <circle cx="71" cy="33" r="5" fill="var(--kawaii-pink)"/>
+            <ellipse cx="50" cy="58" rx="30" ry="27" fill="var(--kawaii-brown-light)"/>
+            <ellipse cx="50" cy="67" rx="20" ry="16" fill="var(--kawaii-cream)"/>
+            <ellipse cx="50" cy="59" rx="4" ry="3" fill="var(--kawaii-blush)"/>
+            ${kawaiiFace(50, 52, 12, 62, `cat`)}
+          `;
+          break;
+        case `bird`:
+          art = `
+            <ellipse cx="26" cy="54" rx="13" ry="9" transform="rotate(-25 26 54)" fill="var(--kawaii-blue)"/>
+            <ellipse cx="74" cy="54" rx="13" ry="9" transform="rotate(25 74 54)" fill="var(--kawaii-blue)"/>
+            <circle cx="50" cy="54" r="24" fill="var(--kawaii-sky)"/>
+            <ellipse cx="50" cy="64" rx="15" ry="12" fill="var(--kawaii-white)" opacity="0.85"/>
+            <ellipse cx="43" cy="37" rx="9" ry="4" fill="var(--kawaii-white)" opacity="0.45"/>
+            ${kawaiiFace(50, 49, 10, 57, `beak`)}
+          `;
+          break;
+        case `fish`:
+          art = `
+            <polygon points="72,54 92,36 90,72" fill="var(--kawaii-orange)"/>
+            <ellipse cx="46" cy="54" rx="30" ry="22" fill="var(--kawaii-butter)"/>
+            <path d="M 38 33 Q 48 20 58 34" fill="var(--kawaii-orange)"/>
+            <ellipse cx="40" cy="40" rx="10" ry="5" fill="var(--kawaii-white)" opacity="0.5"/>
+            <circle cx="22" cy="34" r="3.5" fill="var(--kawaii-sky)"/>
+            <circle cx="15" cy="24" r="2.5" fill="var(--kawaii-sky)"/>
+            ${kawaiiFace(37, 51, 9, 59, `smile`)}
+          `;
+          break;
+        case `turtle`:
+          art = `
+            <ellipse cx="30" cy="76" rx="7" ry="6" fill="var(--kawaii-green-light)"/>
+            <ellipse cx="64" cy="76" rx="7" ry="6" fill="var(--kawaii-green-light)"/>
+            <path d="M 18 66 C 18 35, 76 35, 76 66 Z" fill="var(--kawaii-green-dark)"/>
+            <ellipse cx="47" cy="52" rx="16" ry="10" fill="var(--kawaii-green)" opacity="0.7"/>
+            <rect x="16" y="62" width="62" height="7" rx="3.5" fill="var(--kawaii-butter)"/>
+            <circle cx="77" cy="53" r="14" fill="var(--kawaii-green-light)"/>
+            <circle cx="82" cy="49" r="3" fill="var(--kawaii-ink)"/>
+            <circle cx="81" cy="48" r="1" fill="var(--kawaii-white)"/>
+            <ellipse cx="83" cy="56" rx="4" ry="2.5" fill="var(--kawaii-blush)" opacity="0.75"/>
+          `;
+          break;
+        case `horse`:
+          art = `
+            <polygon points="30,36 33,16 44,30" fill="var(--kawaii-brown)"/>
+            <polygon points="70,36 67,16 56,30" fill="var(--kawaii-brown)"/>
+            <path d="M 42 26 Q 50 14 58 26 L 54 36 L 46 36 Z" fill="var(--kawaii-brown-dark)"/>
+            <ellipse cx="50" cy="55" rx="23" ry="28" fill="var(--kawaii-brown)"/>
+            <ellipse cx="50" cy="68" rx="16" ry="13" fill="var(--kawaii-cream)"/>
+            <circle cx="43" cy="65" r="2.2" fill="var(--kawaii-ink)"/>
+            <circle cx="57" cy="65" r="2.2" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 48, 11, 72, `smile`)}
+          `;
+          break;
+        case `cow`:
+          art = `
+            <path d="M 27 32 Q 20 20 31 24" fill="var(--kawaii-butter)" stroke="var(--kawaii-ink)" stroke-width="1.8"/>
+            <path d="M 73 32 Q 80 20 69 24" fill="var(--kawaii-butter)" stroke="var(--kawaii-ink)" stroke-width="1.8"/>
+            <ellipse cx="22" cy="43" rx="9" ry="5" transform="rotate(-20 22 43)" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="1.8"/>
+            <ellipse cx="78" cy="43" rx="9" ry="5" transform="rotate(20 78 43)" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="1.8"/>
+            <ellipse cx="50" cy="54" rx="26" ry="26" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="2"/>
+            <circle cx="36" cy="39" r="8" fill="var(--kawaii-ink)"/>
+            <ellipse cx="50" cy="66" rx="19" ry="12" fill="var(--kawaii-pink)"/>
+            <circle cx="43" cy="64" r="2.2" fill="var(--kawaii-ink)"/>
+            <circle cx="57" cy="64" r="2.2" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 47, 11, 70, `smile`)}
+          `;
+          break;
+        case `pig`:
+          art = `
+            <polygon points="24,42 25,20 42,32" fill="var(--kawaii-pink)"/>
+            <polygon points="76,42 75,20 58,32" fill="var(--kawaii-pink)"/>
+            <circle cx="50" cy="56" r="27" fill="var(--kawaii-pink)"/>
+            <ellipse cx="42" cy="36" rx="10" ry="5" fill="var(--kawaii-white)" opacity="0.4"/>
+            <ellipse cx="50" cy="60" rx="11" ry="8" fill="var(--kawaii-blush)"/>
+            <circle cx="46" cy="60" r="2.2" fill="var(--kawaii-ink)"/>
+            <circle cx="54" cy="60" r="2.2" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 48, 12, 68, `smile`)}
+          `;
+          break;
+        case `sheep`:
+          art = `
+            <circle cx="34" cy="32" r="14" fill="var(--kawaii-cream)"/>
+            <circle cx="50" cy="27" r="15" fill="var(--kawaii-cream)"/>
+            <circle cx="66" cy="32" r="14" fill="var(--kawaii-cream)"/>
+            <circle cx="25" cy="50" r="14" fill="var(--kawaii-cream)"/>
+            <circle cx="75" cy="50" r="14" fill="var(--kawaii-cream)"/>
+            <circle cx="33" cy="68" r="14" fill="var(--kawaii-cream)"/>
+            <circle cx="67" cy="68" r="14" fill="var(--kawaii-cream)"/>
+            <circle cx="50" cy="72" r="14" fill="var(--kawaii-cream)"/>
+            <ellipse cx="50" cy="55" rx="20" ry="18" fill="var(--kawaii-peach)"/>
+            <circle cx="50" cy="38" r="8" fill="var(--kawaii-cream)"/>
+            ${kawaiiFace(50, 52, 9, 61, `cat`)}
+          `;
+          break;
+        case `chicken`:
+          art = `
+            <circle cx="43" cy="25" r="7" fill="var(--kawaii-red)"/>
+            <circle cx="52" cy="22" r="8" fill="var(--kawaii-red)"/>
+            <circle cx="60" cy="27" r="6" fill="var(--kawaii-red)"/>
+            <ellipse cx="50" cy="58" rx="25" ry="26" fill="var(--kawaii-cream)"/>
+            <ellipse cx="26" cy="60" rx="8" ry="12" transform="rotate(15 26 60)" fill="var(--kawaii-butter)"/>
+            <ellipse cx="74" cy="60" rx="8" ry="12" transform="rotate(-15 74 60)" fill="var(--kawaii-butter)"/>
+            ${kawaiiFace(50, 50, 10, 58, `beak`)}
+          `;
+          break;
+        case `duck`:
+          art = `
+            <path d="M 46 25 Q 50 14 57 24" fill="var(--kawaii-gold)"/>
+            <ellipse cx="50" cy="58" rx="26" ry="25" fill="var(--kawaii-butter)"/>
+            <ellipse cx="42" cy="40" rx="10" ry="5" fill="var(--kawaii-white)" opacity="0.5"/>
+            <ellipse cx="50" cy="61" rx="12" ry="6" fill="var(--kawaii-orange)"/>
+            ${kawaiiFace(50, 48, 11, 56, `none`)}
+          `;
+          break;
+        case `frog`:
+          art = `
+            <circle cx="33" cy="36" r="13" fill="var(--kawaii-green-light)"/>
+            <circle cx="67" cy="36" r="13" fill="var(--kawaii-green-light)"/>
+            <ellipse cx="50" cy="58" rx="29" ry="22" fill="var(--kawaii-green-light)"/>
+            <ellipse cx="50" cy="67" rx="19" ry="11" fill="var(--kawaii-cream)"/>
+            ${kawaiiFace(50, 36, 17, 56, `smile`)}
+          `;
+          break;
+        case `lion`:
+          art = `
+            <circle cx="50" cy="52" r="35" fill="var(--kawaii-orange)"/>
+            <circle cx="24" cy="36" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="76" cy="36" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="36" cy="22" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="64" cy="22" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="24" cy="68" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="76" cy="68" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="50" cy="54" r="23" fill="var(--kawaii-butter)"/>
+            <polygon points="46,56 54,56 50,61" fill="var(--kawaii-brown)"/>
+            ${kawaiiFace(50, 49, 10, 62, `cat`)}
+          `;
+          break;
+        case `tiger`:
+          art = `
+            <circle cx="27" cy="32" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="73" cy="32" r="10" fill="var(--kawaii-orange)"/>
+            <circle cx="50" cy="55" r="27" fill="var(--kawaii-orange)"/>
+            <path d="M 46 28 L 50 38 L 54 28 Z" fill="var(--kawaii-ink)"/>
+            <path d="M 24 52 L 34 55 L 24 58 Z" fill="var(--kawaii-ink)"/>
+            <path d="M 76 52 L 66 55 L 76 58 Z" fill="var(--kawaii-ink)"/>
+            <ellipse cx="50" cy="63" rx="14" ry="11" fill="var(--kawaii-cream)"/>
+            <polygon points="46,57 54,57 50,62" fill="var(--kawaii-blush)"/>
+            ${kawaiiFace(50, 49, 11, 63, `cat`)}
+          `;
+          break;
+        case `elephant`:
+          art = `
+            <ellipse cx="22" cy="52" rx="16" ry="22" fill="var(--kawaii-grey)"/>
+            <ellipse cx="78" cy="52" rx="16" ry="22" fill="var(--kawaii-grey)"/>
+            <ellipse cx="22" cy="53" rx="9" ry="14" fill="var(--kawaii-pink)"/>
+            <ellipse cx="78" cy="53" rx="9" ry="14" fill="var(--kawaii-pink)"/>
+            <circle cx="50" cy="52" r="25" fill="var(--kawaii-grey-light)"/>
+            <path d="M 45 55 Q 45 78 58 76 Q 63 75 61 70 Q 53 70 55 55 Z" fill="var(--kawaii-grey)"/>
+            ${kawaiiFace(50, 47, 11, 56, `none`)}
+          `;
+          break;
+        case `giraffe`:
+          art = `
+            <line x1="40" y1="26" x2="36" y2="14" stroke="var(--kawaii-brown)" stroke-width="4" stroke-linecap="round"/>
+            <line x1="60" y1="26" x2="64" y2="14" stroke="var(--kawaii-brown)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="36" cy="14" r="4.5" fill="var(--kawaii-brown)"/>
+            <circle cx="64" cy="14" r="4.5" fill="var(--kawaii-brown)"/>
+            <ellipse cx="27" cy="36" rx="9" ry="5" transform="rotate(-20 27 36)" fill="var(--kawaii-butter)"/>
+            <ellipse cx="73" cy="36" rx="9" ry="5" transform="rotate(20 73 36)" fill="var(--kawaii-butter)"/>
+            <rect x="38" y="60" width="24" height="28" rx="10" fill="var(--kawaii-butter)"/>
+            <circle cx="46" cy="74" r="4" fill="var(--kawaii-orange)"/>
+            <circle cx="56" cy="82" r="3.5" fill="var(--kawaii-orange)"/>
+            <ellipse cx="50" cy="46" rx="22" ry="22" fill="var(--kawaii-butter)"/>
+            <ellipse cx="50" cy="57" rx="15" ry="10" fill="var(--kawaii-cream)"/>
+            ${kawaiiFace(50, 43, 10, 56, `smile`)}
+          `;
+          break;
+        case `monkey`:
+          art = `
+            <circle cx="22" cy="50" r="11" fill="var(--kawaii-brown)"/>
+            <circle cx="78" cy="50" r="11" fill="var(--kawaii-brown)"/>
+            <circle cx="22" cy="50" r="6" fill="var(--kawaii-peach)"/>
+            <circle cx="78" cy="50" r="6" fill="var(--kawaii-peach)"/>
+            <circle cx="50" cy="52" r="25" fill="var(--kawaii-brown)"/>
+            <ellipse cx="50" cy="57" rx="19" ry="16" fill="var(--kawaii-peach)"/>
+            <circle cx="43" cy="45" r="9" fill="var(--kawaii-peach)"/>
+            <circle cx="57" cy="45" r="9" fill="var(--kawaii-peach)"/>
+            ${kawaiiFace(50, 47, 9, 60, `smile`)}
+          `;
+          break;
+        case `zebra`:
+          art = `
+            <polygon points="30,36 33,17 44,30" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="2"/>
+            <polygon points="70,36 67,17 56,30" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="2"/>
+            <ellipse cx="50" cy="56" rx="23" ry="27" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="2"/>
+            <path d="M 46 30 L 50 40 L 54 30 Z" fill="var(--kawaii-ink)"/>
+            <path d="M 28 48 L 37 51 L 28 54 Z" fill="var(--kawaii-ink)"/>
+            <path d="M 72 48 L 63 51 L 72 54 Z" fill="var(--kawaii-ink)"/>
+            <ellipse cx="50" cy="69" rx="15" ry="11" fill="var(--kawaii-grey-dark)"/>
+            ${kawaiiFace(50, 49, 10, 69, `smile`)}
+          `;
+          break;
+        case `bear`:
+          art = `
+            <circle cx="28" cy="30" r="11" fill="var(--kawaii-brown)"/>
+            <circle cx="72" cy="30" r="11" fill="var(--kawaii-brown)"/>
+            <circle cx="28" cy="30" r="6" fill="var(--kawaii-peach)"/>
+            <circle cx="72" cy="30" r="6" fill="var(--kawaii-peach)"/>
+            <circle cx="50" cy="55" r="28" fill="var(--kawaii-brown)"/>
+            <ellipse cx="50" cy="61" rx="13" ry="10" fill="var(--kawaii-cream)"/>
+            <ellipse cx="50" cy="56" rx="5" ry="3.5" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 49, 12, 62, `cat`)}
+          `;
+          break;
+        case `wolf`:
+          art = `
+            <polygon points="24,44 27,16 44,31" fill="var(--kawaii-grey-dark)"/>
+            <polygon points="76,44 73,16 56,31" fill="var(--kawaii-grey-dark)"/>
+            <polygon points="28,40 30,22 41,32" fill="var(--kawaii-grey-light)"/>
+            <polygon points="72,40 70,22 59,32" fill="var(--kawaii-grey-light)"/>
+            <ellipse cx="50" cy="56" rx="26" ry="24" fill="var(--kawaii-grey)"/>
+            <ellipse cx="50" cy="64" rx="16" ry="12" fill="var(--kawaii-white)"/>
+            <ellipse cx="50" cy="58" rx="5" ry="3.8" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 50, 11, 64, `cat`)}
+          `;
+          break;
+        case `fox`:
+          art = `
+            <polygon points="23,44 26,17 44,32" fill="var(--kawaii-orange)"/>
+            <polygon points="77,44 74,17 56,32" fill="var(--kawaii-orange)"/>
+            <polygon points="27,40 29,23 41,33" fill="var(--kawaii-cream)"/>
+            <polygon points="73,40 71,23 59,33" fill="var(--kawaii-cream)"/>
+            <ellipse cx="50" cy="56" rx="27" ry="23" fill="var(--kawaii-orange)"/>
+            <path d="M 24 58 Q 37 78 50 78 Q 63 78 76 58 Q 62 56 50 66 Q 38 56 24 58 Z" fill="var(--kawaii-white)"/>
+            <circle cx="50" cy="62" r="4" fill="var(--kawaii-ink)"/>
+            ${kawaiiFace(50, 50, 12, 62, `none`)}
+          `;
+          break;
+        case `snake`:
+          art = `
+            <path d="M 22 72 Q 18 52 44 58 Q 74 64 72 44" fill="none" stroke="var(--kawaii-green)" stroke-width="16" stroke-linecap="round"/>
+            <circle cx="62" cy="40" r="18" fill="var(--kawaii-green-light)"/>
+            <path d="M 62 58 L 62 66 L 59 69 M 62 66 L 65 69" fill="none" stroke="var(--kawaii-red)" stroke-width="2.2" stroke-linecap="round"/>
+            ${kawaiiFace(62, 38, 8, 46, `smile`)}
+          `;
+          break;
+        case `crocodile`:
+          art = `
+            <circle cx="38" cy="36" r="10" fill="var(--kawaii-green)"/>
+            <circle cx="62" cy="36" r="10" fill="var(--kawaii-green)"/>
+            <rect x="20" y="42" width="60" height="28" rx="14" fill="var(--kawaii-green)"/>
+            <rect x="24" y="58" width="52" height="12" rx="6" fill="var(--kawaii-green-light)"/>
+            <polygon points="32,58 36,64 40,58" fill="var(--kawaii-white)"/>
+            <polygon points="46,58 50,64 54,58" fill="var(--kawaii-white)"/>
+            <polygon points="60,58 64,64 68,58" fill="var(--kawaii-white)"/>
+            ${kawaiiFace(50, 36, 12, 50, `none`)}
+          `;
+          break;
+        case `shark`:
+          art = `
+            <path d="M 45 28 L 54 12 L 62 30 Z" fill="var(--kawaii-grey-dark)"/>
+            <ellipse cx="50" cy="56" rx="30" ry="24" fill="var(--kawaii-grey)"/>
+            <ellipse cx="50" cy="66" rx="22" ry="13" fill="var(--kawaii-white)"/>
+            <polygon points="40,62 44,67 48,62" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="1.2"/>
+            <polygon points="52,62 56,67 60,62" fill="var(--kawaii-white)" stroke="var(--kawaii-ink)" stroke-width="1.2"/>
+            ${kawaiiFace(50, 49, 12, 57, `smile`)}
+          `;
+          break;
+        case `whale`:
+          art = `
+            <path d="M 48 30 Q 40 16 32 22 M 52 30 Q 60 16 68 22" fill="none" stroke="var(--kawaii-sky)" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="50" cy="58" rx="32" ry="24" fill="var(--kawaii-blue)"/>
+            <ellipse cx="50" cy="70" rx="22" ry="11" fill="var(--kawaii-sky)"/>
+            <ellipse cx="40" cy="43" rx="11" ry="5" fill="var(--kawaii-white)" opacity="0.4"/>
+            ${kawaiiFace(50, 53, 13, 62, `smile`)}
+          `;
+          break;
+        case `dolphin`:
+          art = `
+            <path d="M 48 26 L 56 14 L 62 28 Z" fill="var(--kawaii-grey)"/>
+            <ellipse cx="48" cy="55" rx="29" ry="22" fill="var(--kawaii-grey-light)"/>
+            <ellipse cx="75" cy="59" rx="10" ry="6" fill="var(--kawaii-grey-light)"/>
+            <ellipse cx="48" cy="66" rx="20" ry="10" fill="var(--kawaii-white)"/>
+            ${kawaiiFace(50, 49, 12, 58, `smile`)}
+          `;
+          break;
+        case `butterfly`:
+          art = `
+            <ellipse cx="30" cy="40" rx="18" ry="16" fill="var(--kawaii-pink)"/>
+            <ellipse cx="70" cy="40" rx="18" ry="16" fill="var(--kawaii-pink)"/>
+            <ellipse cx="33" cy="64" rx="14" ry="13" fill="var(--kawaii-lavender)"/>
+            <ellipse cx="67" cy="64" rx="14" ry="13" fill="var(--kawaii-lavender)"/>
+            <circle cx="28" cy="39" r="6" fill="var(--kawaii-butter)"/>
+            <circle cx="72" cy="39" r="6" fill="var(--kawaii-butter)"/>
+            <path d="M 46 32 Q 40 18 35 22 M 54 32 Q 60 18 65 22" fill="none" stroke="var(--kawaii-ink)" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="44" y="30" width="12" height="44" rx="6" fill="var(--kawaii-ink)"/>
+            <circle cx="47.5" cy="40" r="1.5" fill="var(--kawaii-white)"/>
+            <circle cx="52.5" cy="40" r="1.5" fill="var(--kawaii-white)"/>
+          `;
+          break;
+        default:
+          art = `<circle cx="50" cy="50" r="24" fill="var(--kawaii-butter)"/>`;
+      }
+      return wrapStart + art + wrapEnd;
+    }
+
+    /* =========================================================================
+       APP STATE
+       ========================================================================= */
+    let appState = {
+      score: 0,
+      learnedIds: [],
+      riddlesSolved: [],
+      bestStreak: 0,
+      memoryWins: 0,
+      studentName: ``,
+      studentClass: `3ª Elementare`,
+      soundEnabled: true
+    };
+
+    let zooFilter = `all`;
+    let zooSearchQuery = ``;
+    let currentRiddleIdx = 0;
+    let currentStreak = 0;
+    let riddleSolvedInView = false;
+    let showUnsolvedOnly = false;
+    let currentQuizOptions = [];
+
+    let dndSetIndex = 0;
+    let dndPlacements = {}; // riddleId -> word
+    let selectedDndWord = null;
+
+    let memoryPairCount = 6;
+    let memoryDeck = [];
+    let memoryFlippedIndices = [];
+    let memoryMatchedIds = [];
+    let memoryMoves = 0;
+    let memoryLocked = false;
+
+    /* =========================================================================
+       SOUND EFFECTS (Pure Web Audio API synthesis, no external files)
+       ========================================================================= */
+    let audioCtx = null;
+    function playTone(freq, duration, type, delay) {
+      if (!appState.soundEnabled) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === `suspended`) audioCtx.resume();
+        const now = audioCtx.currentTime + (delay || 0);
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type || `sine`;
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.11, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + duration);
+      } catch (e) {
+        // Ignore audio context issues silently
+      }
+    }
+
+    function playSuccessChime() {
+      playTone(523.25, 0.14, `triangle`, 0);
+      playTone(659.25, 0.14, `triangle`, 0.08);
+      playTone(783.99, 0.24, `triangle`, 0.16);
+    }
+
+    function playPopSound() {
+      playTone(440, 0.08, `sine`, 0);
+    }
+
+    function playSoftError() {
+      playTone(260, 0.16, `sine`, 0);
+      playTone(220, 0.18, `sine`, 0.1);
+    }
+
+    function speakEnglish(text) {
+      playPopSound();
+      if (`speechSynthesis` in window && typeof SpeechSynthesisUtterance !== `undefined`) {
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = `en-US`;
+          utter.rate = 0.88;
+          utter.pitch = 1.08;
+          window.speechSynthesis.speak(utter);
+        } catch (e) {
+          // Fallback silent
+        }
+      }
+    }
+
+    function toggleSound() {
+      appState.soundEnabled = !appState.soundEnabled;
+      const lbl = document.getElementById(`sound-toggle-label`);
+      if (lbl) lbl.textContent = appState.soundEnabled ? `Suoni: Attivi` : `Suoni: Spenti`;
+      if (appState.soundEnabled) playPopSound();
+      saveAppState();
+    }
+
+    /* =========================================================================
+       CONFETTI ENGINE
+       ========================================================================= */
+    let confettiParticles = [];
+    let confettiAnimId = null;
+
+    function launchConfetti(count) {
+      if (window.matchMedia && window.matchMedia(`(prefers-reduced-motion: reduce)`).matches) return;
+      const canvas = document.getElementById(`confetti-canvas`);
+      if (!canvas) return;
+      const ctx = canvas.getContext(`2d`);
+      if (!ctx) return;
+
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      const styles = getComputedStyle(document.documentElement);
+      const colors = [
+        styles.getPropertyValue(`--primary`).trim() || `#c2207f`,
+        styles.getPropertyValue(`--secondary`).trim() || `#7c52aa`,
+        styles.getPropertyValue(`--tertiary`).trim() || `#0096cc`,
+        styles.getPropertyValue(`--primary-container`).trim() || `#f080c0`,
+        styles.getPropertyValue(`--kawaii-butter`).trim() || `#ffe478`
+      ];
+
+      const total = count || 65;
+      for (let i = 0; i < total; i++) {
+        confettiParticles.push({
+          x: canvas.width * (0.25 + Math.random() * 0.5),
+          y: canvas.height * 0.28,
+          vx: (Math.random() - 0.5) * 14,
+          vy: (Math.random() - 0.9) * 14 - 3,
+          size: 7 + Math.random() * 7,
+          color: colors[i % colors.length],
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.25,
+          life: 1
+        });
+      }
+
+      if (confettiAnimId) cancelAnimationFrame(confettiAnimId);
+      function tick() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        confettiParticles = confettiParticles.filter(p => p.life > 0 && p.y < canvas.height + 40);
+        for (let i = 0; i < confettiParticles.length; i++) {
+          const p = confettiParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.36;
+          p.rot += p.vrot;
+          p.life -= 0.011;
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.life);
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          if (typeof ctx.roundRect === `function`) {
+            ctx.roundRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.66, 3);
+          } else {
+            ctx.rect(-p.size / 2, -p.size / 3, p.size, p.size * 0.66);
+          }
+          ctx.fill();
+          ctx.restore();
+        }
+        if (confettiParticles.length > 0) {
+          confettiAnimId = requestAnimationFrame(tick);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          confettiAnimId = null;
+        }
+      }
+      confettiAnimId = requestAnimationFrame(tick);
+    }
+
+    /* =========================================================================
+       STATE PERSISTENCE (notebookAppApi)
+       ========================================================================= */
+    async function saveAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState({
+            score: appState.score,
+            learnedIds: appState.learnedIds,
+            riddlesSolved: appState.riddlesSolved,
+            bestStreak: appState.bestStreak,
+            memoryWins: appState.memoryWins,
+            studentName: appState.studentName,
+            studentClass: appState.studentClass,
+            soundEnabled: appState.soundEnabled
+          });
+        }
+      } catch (e) {
+        // Ignore persistence errors in standalone preview
+      }
+    }
+
+    function getRankTitle() {
+      const learned = appState.learnedIds.length;
+      const solved = appState.riddlesSolved.length;
+      if (appState.score >= 250 && appState.memoryWins >= 1) return `Super Animal Expert`;
+      if (learned >= 20 || solved >= 15 || appState.score >= 160) return `Custode dello Zoo`;
+      if (learned >= 8 || solved >= 5 || appState.score >= 60) return `Amico degli Animali`;
+      return `Esploratore Curioso`;
+    }
+
+    function updateHubAndDiploma() {
+      const learned = appState.learnedIds.length;
+      const solved = appState.riddlesSolved.length;
+      const rank = getRankTitle();
+
+      const scoreEl = document.getElementById(`total-score`);
+      if (scoreEl) scoreEl.textContent = String(appState.score);
+
+      const rankEl = document.getElementById(`rank-label`);
+      if (rankEl) rankEl.textContent = rank;
+
+      const cardsText = document.getElementById(`prog-cards-text`);
+      if (cardsText) cardsText.textContent = `${learned} / 30`;
+      const cardsBar = document.getElementById(`prog-cards-bar`);
+      if (cardsBar) cardsBar.style.width = `${Math.round((learned / 30) * 100)}%`;
+
+      const riddlesText = document.getElementById(`prog-riddles-text`);
+      if (riddlesText) riddlesText.textContent = `${solved} / 30`;
+      const riddlesBar = document.getElementById(`prog-riddles-bar`);
+      if (riddlesBar) riddlesBar.style.width = `${Math.round((solved / 30) * 100)}%`;
+
+      const memText = document.getElementById(`prog-memory-text`);
+      if (memText) memText.textContent = String(appState.memoryWins);
+      const memBar = document.getElementById(`prog-memory-bar`);
+      if (memBar) memBar.style.width = `${Math.min(100, appState.memoryWins * 34)}%`;
+
+      const tipEl = document.getElementById(`mascot-tip`);
+      if (tipEl) {
+        if (rank === `Super Animal Expert`) {
+          tipEl.textContent = `Evviva! Sei ufficialmente un Super Animal Expert! Scarica il tuo diploma in fondo alla pagina.`;
+        } else if (learned + solved > 0) {
+          tipEl.textContent = `Fantastico! Hai già ${appState.score} Punti Stella. Continua così per diventare Super Animal Expert!`;
+        } else {
+          tipEl.textContent = `Inizia dalle flashcard oppure prova subito un indovinello per guadagnare le tue prime stelle!`;
+        }
+      }
+
+      // Trophies
+      const tExplorer = document.getElementById(`trophy-explorer`);
+      if (tExplorer) tExplorer.classList.toggle(`unlocked`, learned >= 10);
+      const tFlash = document.getElementById(`trophy-flashcards`);
+      if (tFlash) tFlash.classList.toggle(`unlocked`, learned >= 30);
+      const tRiddles = document.getElementById(`trophy-riddles`);
+      if (tRiddles) tRiddles.classList.toggle(`unlocked`, solved >= 15);
+      const tExpert = document.getElementById(`trophy-expert`);
+      if (tExpert) tExpert.classList.toggle(`unlocked`, appState.score >= 250 && appState.memoryWins >= 1);
+
+      // Certificate preview
+      const nameDisp = document.getElementById(`cert-name-display`);
+      if (nameDisp) nameDisp.textContent = appState.studentName.trim() || `Piccolo Esploratore`;
+      const classDisp = document.getElementById(`cert-class-display`);
+      if (classDisp) classDisp.textContent = appState.studentClass.trim() || `3ª Elementare`;
+      const rankDisp = document.getElementById(`cert-rank-display`);
+      if (rankDisp) rankDisp.textContent = rank;
+
+      const cCards = document.getElementById(`cert-cards-stat`);
+      if (cCards) cCards.textContent = String(learned);
+      const cRid = document.getElementById(`cert-riddles-stat`);
+      if (cRid) cRid.textContent = String(solved);
+      const cMem = document.getElementById(`cert-memory-stat`);
+      if (cMem) cMem.textContent = String(appState.memoryWins);
+      const cScore = document.getElementById(`cert-score-stat`);
+      if (cScore) cScore.textContent = String(appState.score);
+    }
+
+    /* =========================================================================
+       SECTION 2: EXPLORER ZOO FLASHCARDS
+       ========================================================================= */
+    function renderFlashcards() {
+      const grid = document.getElementById(`flashcard-grid`);
+      if (!grid) return;
+
+      const q = zooSearchQuery.trim().toLowerCase();
+      const filtered = ANIMALS.filter(a => {
+        if (zooFilter === `unlearned`) {
+          if (appState.learnedIds.includes(a.id)) return false;
+        } else if (zooFilter !== `all` && a.cat !== zooFilter) {
+          return false;
+        }
+        if (q) {
+          return a.en.toLowerCase().includes(q) || a.it.toLowerCase().includes(q);
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <p class="subhead">Nessun animale trovato qui!</p>
+            <p style="color: var(--on-surface-variant); margin: 0 0 var(--space-md);">
+              Prova a cambiare filtro oppure cancella la parola cercata.
+            </p>
+            <button type="button" class="btn btn-primary btn-sm" onclick="resetZooFilters()">Mostra tutti i 30 animali</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(animal => {
+        const isLearned = appState.learnedIds.includes(animal.id);
+        const fullRiddle = animal.riddle.replace(`_______`, animal.en.toLowerCase());
+        return `
+          <div class="flashcard-wrap">
+            <div class="flashcard ${isLearned ? `is-learned` : ``}" data-animal-id="${animal.id}" tabindex="0" role="button" aria-label="Carta ${animal.en}, tocca per girare" onclick="toggleCardFlip(this)" onkeydown="handleCardKey(event, this)">
+              <div class="flashcard-face flashcard-front">
+                <div class="card-top-meta">
+                  <span class="tag-grape">${animal.catLabel}</span>
+                  <button type="button" class="icon-pill-btn" aria-label="Ascolta ${animal.en} in inglese" onclick="event.stopPropagation(); speakEnglish('${animal.en}')">
+                    <i data-lucide="volume-2" width="18" height="18" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div class="animal-bubble ${animal.bg}">
+                  ${getAnimalSvg(animal.id)}
+                </div>
+                <div>
+                  <p class="animal-word-en">${animal.en}</p>
+                  <p style="margin: 0; font-size: 0.8125rem; color: var(--on-surface-variant);">Tocca per tradurre</p>
+                </div>
+              </div>
+
+              <div class="flashcard-face flashcard-back">
+                <div class="card-top-meta">
+                  <span class="badge-pill">${animal.en}</span>
+                  <button type="button" class="icon-pill-btn" aria-label="Ascolta ${animal.en}" onclick="event.stopPropagation(); speakEnglish('${animal.en}')">
+                    <i data-lucide="volume-2" width="18" height="18" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div>
+                  <p class="animal-word-it">${animal.it}</p>
+                  <p class="riddle-mini">${fullRiddle}</p>
+                </div>
+                <div class="card-bottom-actions">
+                  <button type="button" class="learned-pill-btn ${isLearned ? `active` : ``}" onclick="event.stopPropagation(); toggleLearned('${animal.id}')">
+                    <i data-lucide="${isLearned ? `check` : `star`}" width="16" height="16" aria-hidden="true"></i>
+                    ${isLearned ? `Imparato!` : `Segna imparato (+5)`}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join(``);
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function toggleCardFlip(cardEl) {
+      if (!cardEl) return;
+      cardEl.classList.toggle(`is-flipped`);
+      playPopSound();
+    }
+
+    function handleCardKey(event, cardEl) {
+      if (event.key === `Enter` || event.key === ` `) {
+        event.preventDefault();
+        toggleCardFlip(cardEl);
+      }
+    }
+
+    function flipAllCards(toBack) {
+      const cards = document.querySelectorAll(`.flashcard`);
+      cards.forEach(c => c.classList.toggle(`is-flipped`, toBack));
+      playPopSound();
+    }
+
+    function setZooFilter(filter, btnEl) {
+      zooFilter = filter;
+      const buttons = document.querySelectorAll(`[data-filter]`);
+      buttons.forEach(b => {
+        const active = b === btnEl;
+        b.classList.toggle(`active`, active);
+        b.setAttribute(`aria-pressed`, active ? `true` : `false`);
+      });
+      renderFlashcards();
+    }
+
+    function handleZooSearch(val) {
+      zooSearchQuery = val || ``;
+      renderFlashcards();
+    }
+
+    function resetZooFilters() {
+      zooFilter = `all`;
+      zooSearchQuery = ``;
+      const searchInput = document.getElementById(`zoo-search`);
+      if (searchInput) searchInput.value = ``;
+      const allBtn = document.querySelector(`[data-filter="all"]`);
+      if (allBtn) setZooFilter(`all`, allBtn);
+      else renderFlashcards();
+    }
+
+    function toggleLearned(id) {
+      const idx = appState.learnedIds.indexOf(id);
+      if (idx === -1) {
+        appState.learnedIds.push(id);
+        appState.score += 5;
+        playSuccessChime();
+        if (appState.learnedIds.length === 10 || appState.learnedIds.length === 30) {
+          launchConfetti(80);
+        }
+      } else {
+        appState.learnedIds.splice(idx, 1);
+        appState.score = Math.max(0, appState.score - 5);
+        playPopSound();
+      }
+      updateHubAndDiploma();
+      renderFlashcards();
+      saveAppState();
+    }
+
+    /* =========================================================================
+       SECTION 3: PICCOLO ZOO EXERCISES (QUIZ & DRAG-AND-DROP)
+       ========================================================================= */
+    function switchZooMode(mode) {
+      const quizEl = document.getElementById(`mode-quiz`);
+      const dndEl = document.getElementById(`mode-dnd`);
+      const qBtn = document.getElementById(`tab-quiz-btn`);
+      const dBtn = document.getElementById(`tab-dnd-btn`);
+      if (!quizEl || !dndEl || !qBtn || !dBtn) return;
+
+      const isQuiz = mode === `quiz`;
+      quizEl.style.display = isQuiz ? `grid` : `none`;
+      dndEl.style.display = isQuiz ? `none` : `grid`;
+      qBtn.setAttribute(`aria-selected`, isQuiz ? `true` : `false`);
+      dBtn.setAttribute(`aria-selected`, isQuiz ? `false` : `true`);
+      playPopSound();
+    }
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = tmp;
+      }
+      return copy;
+    }
+
+    function renderQuizQuestion() {
+      const animal = ANIMALS[currentRiddleIdx];
+      if (!animal) return;
+      riddleSolvedInView = false;
+
+      const counterEl = document.getElementById(`quiz-counter`);
+      if (counterEl) counterEl.textContent = `Indovinello ${currentRiddleIdx + 1} di 30`;
+
+      const streakEl = document.getElementById(`quiz-streak-pill`);
+      if (streakEl) streakEl.textContent = `Serie: ${currentStreak}`;
+
+      const textEl = document.getElementById(`riddle-text`);
+      if (textEl) {
+        const parts = animal.riddle.split(`_______`);
+        textEl.innerHTML = `${parts[0]}<span id="riddle-blank-pill" class="blank-pill">?</span>${parts[1] || ``}`;
+      }
+
+      const hintEl = document.getElementById(`riddle-hint-text`);
+      if (hintEl) {
+        hintEl.style.display = `none`;
+        hintEl.textContent = `Aiuto: ${animal.hintIt}`;
+      }
+
+      const distractors = shuffleArray(ANIMALS.filter(a => a.id !== animal.id)).slice(0, 3);
+      currentQuizOptions = shuffleArray([animal, ...distractors]);
+
+      const optGrid = document.getElementById(`quiz-options`);
+      if (optGrid) {
+        optGrid.innerHTML = currentQuizOptions.map(opt => `
+          <button type="button" class="option-card-btn" data-opt-id="${opt.id}" onclick="checkQuizOption('${opt.id}', this)">
+            <div class="option-mini-svg">${getAnimalSvg(opt.id)}</div>
+            <div class="option-label-wrap">
+              <span class="option-word">${opt.en}</span>
+              <span class="option-sub">${opt.catLabel}</span>
+            </div>
+          </button>
+        `).join(``);
+      }
+
+      const fbEl = document.getElementById(`quiz-feedback`);
+      if (fbEl) fbEl.innerHTML = ``;
+    }
+
+    function toggleRiddleHint() {
+      const hintEl = document.getElementById(`riddle-hint-text`);
+      if (!hintEl) return;
+      hintEl.style.display = hintEl.style.display === `none` ? `block` : `none`;
+      playPopSound();
+    }
+
+    function speakCurrentRiddle() {
+      const animal = ANIMALS[currentRiddleIdx];
+      if (!animal) return;
+      const phrase = riddleSolvedInView
+        ? animal.riddle.replace(`_______`, animal.en.toLowerCase())
+        : animal.riddle.replace(`_______`, `blank`);
+      speakEnglish(phrase);
+    }
+
+    function checkQuizOption(chosenId, btnEl) {
+      if (riddleSolvedInView) return;
+      const animal = ANIMALS[currentRiddleIdx];
+      const fbEl = document.getElementById(`quiz-feedback`);
+      if (!animal || !fbEl) return;
+
+      if (chosenId === animal.id) {
+        riddleSolvedInView = true;
+        btnEl.classList.add(`is-correct`);
+        document.querySelectorAll(`.option-card-btn`).forEach(b => { b.disabled = true; });
+
+        const blank = document.getElementById(`riddle-blank-pill`);
+        if (blank) {
+          blank.textContent = animal.en.toLowerCase();
+          blank.classList.add(`solved`);
+        }
+
+        let bonusMsg = ``;
+        if (!appState.riddlesSolved.includes(animal.id)) {
+          appState.riddlesSolved.push(animal.id);
+          appState.score += 10;
+          bonusMsg = ` (+10 Punti Stella!)`;
+        }
+        currentStreak += 1;
+        if (currentStreak > appState.bestStreak) appState.bestStreak = currentStreak;
+
+        const streakEl = document.getElementById(`quiz-streak-pill`);
+        if (streakEl) streakEl.textContent = `Serie: ${currentStreak}`;
+
+        playSuccessChime();
+        if (currentStreak % 3 === 0 || appState.riddlesSolved.length === 15 || appState.riddlesSolved.length === 30) {
+          launchConfetti(60);
+        }
+
+        fbEl.innerHTML = `
+          <div class="feedback-banner success">
+            <span>Bravissimo! "${animal.en}" significa ${animal.it}${bonusMsg}</span>
+            <button type="button" class="btn btn-positive btn-sm" onclick="nextRiddle()">Prossimo indovinello →</button>
+          </div>
+        `;
+        updateHubAndDiploma();
+        saveAppState();
+      } else {
+        btnEl.classList.add(`is-wrong`);
+        btnEl.disabled = true;
+        currentStreak = 0;
+        const streakEl = document.getElementById(`quiz-streak-pill`);
+        if (streakEl) streakEl.textContent = `Serie: 0`;
+        playSoftError();
+        fbEl.innerHTML = `
+          <div class="feedback-banner warning">
+            <span>Quasi! Rileggi l’indizio o prova “Aiuto in italiano”.</span>
+          </div>
+        `;
+      }
+    }
+
+    function toggleUnsolvedOnly() {
+      showUnsolvedOnly = !showUnsolvedOnly;
+      const btn = document.getElementById(`quiz-unsolved-toggle`);
+      if (btn) {
+        btn.classList.toggle(`active`, showUnsolvedOnly);
+        btn.setAttribute(`aria-pressed`, showUnsolvedOnly ? `true` : `false`);
+      }
+      if (showUnsolvedOnly && appState.riddlesSolved.includes(ANIMALS[currentRiddleIdx].id)) {
+        nextRiddle();
+      }
+    }
+
+    function nextRiddle() {
+      if (showUnsolvedOnly) {
+        const unsolvedIndices = ANIMALS.map((a, i) => appState.riddlesSolved.includes(a.id) ? -1 : i).filter(i => i !== -1);
+        if (unsolvedIndices.length > 0) {
+          const nextIdx = unsolvedIndices.find(i => i > currentRiddleIdx);
+          currentRiddleIdx = nextIdx !== undefined ? nextIdx : unsolvedIndices[0];
+          renderQuizQuestion();
+          return;
+        }
+      }
+      currentRiddleIdx = (currentRiddleIdx + 1) % ANIMALS.length;
+      renderQuizQuestion();
+    }
+
+    function prevRiddle() {
+      currentRiddleIdx = (currentRiddleIdx - 1 + ANIMALS.length) % ANIMALS.length;
+      renderQuizQuestion();
+    }
+
+    /* Mode B: Drag & Drop / Tap-to-place */
+    function renderDndSetButtons() {
+      const container = document.getElementById(`dnd-set-buttons`);
+      if (!container) return;
+      let html = ``;
+      for (let s = 0; s < 6; s++) {
+        const startNum = s * 5 + 1;
+        const endNum = s * 5 + 5;
+        const active = s === dndSetIndex;
+        html += `<button type="button" class="chip ${active ? `active` : ``}" aria-pressed="${active ? `true` : `false`}" onclick="selectDndSet(${s})">Gruppo ${startNum}–${endNum}</button>`;
+      }
+      container.innerHTML = html;
+    }
+
+    function selectDndSet(idx) {
+      dndSetIndex = idx;
+      dndPlacements = {};
+      selectedDndWord = null;
+      renderDndSetButtons();
+      renderDndWorkspace();
+      playPopSound();
+    }
+
+    function renderDndWorkspace() {
+      const group = ANIMALS.slice(dndSetIndex * 5, dndSetIndex * 5 + 5);
+      const bankEl = document.getElementById(`dnd-word-bank`);
+      const listEl = document.getElementById(`dnd-sentences`);
+      const fbEl = document.getElementById(`dnd-feedback`);
+      if (fbEl) fbEl.textContent = ``;
+
+      const usedWords = Object.values(dndPlacements);
+      const shuffledGroup = shuffleArray(group);
+
+      if (bankEl) {
+        bankEl.innerHTML = shuffledGroup.map(a => {
+          const word = a.en.toLowerCase();
+          const isUsed = usedWords.includes(word);
+          const isSelected = selectedDndWord === word;
+          return `
+            <button type="button"
+              class="word-sticker ${isUsed ? `used` : ``} ${isSelected ? `selected` : ``}"
+              draggable="${isUsed ? `false` : `true`}"
+              ${isUsed ? `disabled` : ``}
+              ondragstart="handleDndDragStart(event, '${word}')"
+              onclick="selectWordForTap('${word}')">
+              ${word}
+            </button>
+          `;
+        }).join(``);
+      }
+
+      if (listEl) {
+        listEl.innerHTML = group.map(a => {
+          const parts = a.riddle.split(`_______`);
+          const placed = dndPlacements[a.id] || ``;
+          return `
+            <div class="dnd-row" id="dnd-row-${a.id}">
+              <div class="dnd-sentence">
+                <span>${parts[0]}</span>
+                <button type="button"
+                  class="drop-slot ${placed ? `filled` : ``}"
+                  ondragover="handleDndDragOver(event, this)"
+                  ondragleave="handleDndDragLeave(this)"
+                  ondrop="handleDndDrop(event, '${a.id}', this)"
+                  onclick="handleSlotTap('${a.id}')">
+                  ${placed || `Trascina qui`}
+                </button>
+                <span>${parts[1] || ``}</span>
+              </div>
+              <span style="font-size: 0.875rem; color: var(--on-surface-variant); font-weight: 600;">${a.hintIt}</span>
+            </div>
+          `;
+        }).join(``);
+      }
+    }
+
+    function handleDndDragStart(event, word) {
+      selectedDndWord = word;
+      if (event.dataTransfer) {
+        event.dataTransfer.setData(`text/plain`, word);
+        event.dataTransfer.effectAllowed = `move`;
+      }
+    }
+
+    function handleDndDragOver(event, slotEl) {
+      event.preventDefault();
+      slotEl.classList.add(`drag-over`);
+    }
+
+    function handleDndDragLeave(slotEl) {
+      slotEl.classList.remove(`drag-over`);
+    }
+
+    function handleDndDrop(event, riddleId, slotEl) {
+      event.preventDefault();
+      slotEl.classList.remove(`drag-over`);
+      const word = (event.dataTransfer && event.dataTransfer.getData(`text/plain`)) || selectedDndWord;
+      if (!word) return;
+      placeWordInSlot(riddleId, word);
+    }
+
+    function selectWordForTap(word) {
+      selectedDndWord = selectedDndWord === word ? null : word;
+      playPopSound();
+      renderDndWorkspace();
+    }
+
+    function handleSlotTap(riddleId) {
+      if (selectedDndWord) {
+        placeWordInSlot(riddleId, selectedDndWord);
+      } else if (dndPlacements[riddleId]) {
+        delete dndPlacements[riddleId];
+        playPopSound();
+        renderDndWorkspace();
+      }
+    }
+
+    function placeWordInSlot(riddleId, word) {
+      // Remove word from any previous slot
+      Object.keys(dndPlacements).forEach(k => {
+        if (dndPlacements[k] === word) delete dndPlacements[k];
+      });
+      dndPlacements[riddleId] = word;
+      selectedDndWord = null;
+      playPopSound();
+      renderDndWorkspace();
+    }
+
+    function resetDndSet() {
+      dndPlacements = {};
+      selectedDndWord = null;
+      renderDndWorkspace();
+      playPopSound();
+    }
+
+    function checkDndAnswers() {
+      const group = ANIMALS.slice(dndSetIndex * 5, dndSetIndex * 5 + 5);
+      let correctCount = 0;
+      let newPoints = 0;
+
+      group.forEach(a => {
+        const row = document.getElementById(`dnd-row-${a.id}`);
+        const placed = dndPlacements[a.id];
+        const isCorrect = placed === a.en.toLowerCase();
+        if (row) {
+          row.classList.remove(`correct`, `wrong`);
+          row.classList.add(isCorrect ? `correct` : `wrong`);
+        }
+        if (isCorrect) {
+          correctCount += 1;
+          if (!appState.riddlesSolved.includes(a.id)) {
+            appState.riddlesSolved.push(a.id);
+            appState.score += 10;
+            newPoints += 10;
+          }
+        }
+      });
+
+      const fbEl = document.getElementById(`dnd-feedback`);
+      if (correctCount === 5) {
+        playSuccessChime();
+        launchConfetti(70);
+        if (fbEl) {
+          fbEl.style.color = `var(--positive)`;
+          fbEl.textContent = `Perfetto! 5 su 5! ${newPoints > 0 ? `+${newPoints} Punti Stella!` : ``}`;
+        }
+      } else {
+        playSoftError();
+        if (fbEl) {
+          fbEl.style.color = `var(--warning)`;
+          fbEl.textContent = `Hai indovinato ${correctCount} su 5! Tocca le caselle rosse per spostare le parole.`;
+        }
+      }
+
+      updateHubAndDiploma();
+      saveAppState();
+    }
+
+    /* =========================================================================
+       SECTION 4: MEMORY MATCH GAME
+       ========================================================================= */
+    function startMemoryGame(pairs, btnEl) {
+      memoryPairCount = pairs;
+      if (btnEl) {
+        document.querySelectorAll(`[data-pairs]`).forEach(b => {
+          const active = b === btnEl;
+          b.classList.toggle(`active`, active);
+          b.setAttribute(`aria-pressed`, active ? `true` : `false`);
+        });
+      }
+      restartCurrentMemory();
+    }
+
+    function restartCurrentMemory() {
+      const chosen = shuffleArray(ANIMALS).slice(0, memoryPairCount);
+      const cards = [];
+      chosen.forEach(a => {
+        cards.push({ id: a.id, lang: `EN`, label: a.en, showArt: false });
+        cards.push({ id: a.id, lang: `IT`, label: a.it, showArt: true });
+      });
+      memoryDeck = shuffleArray(cards);
+      memoryFlippedIndices = [];
+      memoryMatchedIds = [];
+      memoryMoves = 0;
+      memoryLocked = false;
+      renderMemoryGrid();
+      const fbEl = document.getElementById(`memory-feedback`);
+      if (fbEl) fbEl.innerHTML = ``;
+    }
+
+    function renderMemoryGrid() {
+      const grid = document.getElementById(`memory-grid`);
+      const movesEl = document.getElementById(`mem-moves`);
+      const matchedEl = document.getElementById(`mem-matched`);
+      const totalEl = document.getElementById(`mem-total`);
+
+      if (movesEl) movesEl.textContent = String(memoryMoves);
+      if (matchedEl) matchedEl.textContent = String(memoryMatchedIds.length);
+      if (totalEl) totalEl.textContent = String(memoryPairCount);
+      if (!grid) return;
+
+      grid.classList.toggle(`cols-5`, memoryPairCount === 10);
+
+      grid.innerHTML = memoryDeck.map((card, idx) => {
+        const isFlipped = memoryFlippedIndices.includes(idx);
+        const isMatched = memoryMatchedIds.includes(card.id);
+        return `
+          <div class="mem-card-wrap">
+            <button type="button"
+              class="mem-card ${isFlipped ? `flipped` : ``} ${isMatched ? `matched` : ``}"
+              aria-label="${isFlipped || isMatched ? `${card.label} (${card.lang})` : `Carta coperta ${idx + 1}`}"
+              onclick="flipMemoryCard(${idx})">
+              <span class="mem-face mem-back">
+                <i data-lucide="paw-print" width="28" height="28" aria-hidden="true"></i>
+                <span style="font-weight: 800; font-size: 0.875rem;">Piccolo Zoo</span>
+              </span>
+              <span class="mem-face mem-front">
+                <span class="mem-lang-tag">${card.lang}</span>
+                ${card.showArt ? `<div style="width: 54px; height: 54px;">${getAnimalSvg(card.id)}</div>` : ``}
+                <span class="mem-word">${card.label}</span>
+              </span>
+            </button>
+          </div>
+        `;
+      }).join(``);
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function flipMemoryCard(idx) {
+      if (memoryLocked) return;
+      const card = memoryDeck[idx];
+      if (!card) return;
+      if (memoryMatchedIds.includes(card.id) || memoryFlippedIndices.includes(idx)) return;
+
+      playPopSound();
+      memoryFlippedIndices.push(idx);
+      renderMemoryGrid();
+
+      if (memoryFlippedIndices.length === 2) {
+        memoryMoves += 1;
+        memoryLocked = true;
+        const [i1, i2] = memoryFlippedIndices;
+        const c1 = memoryDeck[i1];
+        const c2 = memoryDeck[i2];
+
+        if (c1.id === c2.id) {
+          setTimeout(() => {
+            memoryMatchedIds.push(c1.id);
+            memoryFlippedIndices = [];
+            memoryLocked = false;
+            playSuccessChime();
+            renderMemoryGrid();
+
+            if (memoryMatchedIds.length === memoryPairCount) {
+              appState.memoryWins += 1;
+              appState.score += 25;
+              launchConfetti(90);
+              const fbEl = document.getElementById(`memory-feedback`);
+              if (fbEl) {
+                fbEl.innerHTML = `
+                  <div class="feedback-banner success">
+                    <span>Fantastico! Hai completato il Memory in ${memoryMoves} mosse (+25 Punti Stella)!</span>
+                    <button type="button" class="btn btn-positive btn-sm" onclick="restartCurrentMemory()">Gioca ancora</button>
+                  </div>
+                `;
+              }
+              updateHubAndDiploma();
+              saveAppState();
+            }
+          }, 380);
+        } else {
+          setTimeout(() => {
+            memoryFlippedIndices = [];
+            memoryLocked = false;
+            renderMemoryGrid();
+          }, 850);
+        }
+      }
+    }
+
+    /* =========================================================================
+       SECTION 5: DIPLOMA DOWNLOAD (Canvas PNG via triggerFileDownload)
+       ========================================================================= */
+    function updateStudentInfo() {
+      const nameInput = document.getElementById(`student-name`);
+      const classInput = document.getElementById(`student-class`);
+      if (nameInput) appState.studentName = nameInput.value;
+      if (classInput) appState.studentClass = classInput.value;
+      updateHubAndDiploma();
+      saveAppState();
+    }
+
+    function downloadDiplomaPng() {
+      const canvas = document.createElement(`canvas`);
+      canvas.width = 1600;
+      canvas.height = 1040;
+      const ctx = canvas.getContext(`2d`);
+      if (!ctx) return;
+
+      const styles = getComputedStyle(document.documentElement);
+      const bg = styles.getPropertyValue(`--background`).trim() || `#fef7ff`;
+      const white = styles.getPropertyValue(`--surface-container-low`).trim() || `#ffffff`;
+      const pinkSoft = styles.getPropertyValue(`--primary-container`).trim() || `#f080c0`;
+      const primary = styles.getPropertyValue(`--primary`).trim() || `#c2207f`;
+      const secondary = styles.getPropertyValue(`--secondary`).trim() || `#7c52aa`;
+      const tertiary = styles.getPropertyValue(`--tertiary`).trim() || `#0096cc`;
+      const plum = styles.getPropertyValue(`--on-surface`).trim() || `#2e1a28`;
+      const dusty = styles.getPropertyValue(`--on-surface-variant`).trim() || `#604868`;
+
+      // Background
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Decorative pastel circles
+      ctx.fillStyle = pinkSoft;
+      ctx.globalAlpha = 0.28;
+      ctx.beginPath(); ctx.arc(140, 140, 110, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(1460, 900, 120, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = tertiary;
+      ctx.beginPath(); ctx.arc(1460, 150, 85, 0, Math.PI * 2); ctx.fill();
+      ctx.globalAlpha = 1;
+
+      // Certificate card
+      ctx.fillStyle = white;
+      ctx.strokeStyle = pinkSoft;
+      ctx.lineWidth = 14;
+      ctx.beginPath();
+      if (typeof ctx.roundRect === `function`) {
+        ctx.roundRect(90, 80, 1420, 880, 48);
+      } else {
+        ctx.rect(90, 80, 1420, 880);
+      }
+      ctx.fill();
+      ctx.stroke();
+
+      // Inner accent border
+      ctx.strokeStyle = secondary;
+      ctx.lineWidth = 3;
+      if (typeof ctx.setLineDash === `function`) ctx.setLineDash([12, 10]);
+      ctx.beginPath();
+      if (typeof ctx.roundRect === `function`) {
+        ctx.roundRect(120, 110, 1360, 820, 34);
+      } else {
+        ctx.rect(120, 110, 1360, 820);
+      }
+      ctx.stroke();
+      if (typeof ctx.setLineDash === `function`) ctx.setLineDash([]);
+
+      // Text
+      ctx.textAlign = `center`;
+      ctx.fillStyle = dusty;
+      ctx.font = `700 28px "DM Sans", sans-serif`;
+      ctx.fillText(`CERTIFICATO UFFICIALE · PICCOLO ZOO`, 800, 210);
+
+      ctx.fillStyle = plum;
+      ctx.font = `900 54px "DM Sans", sans-serif`;
+      ctx.fillText(`Diploma di Inglese`, 800, 290);
+
+      ctx.fillStyle = dusty;
+      ctx.font = `600 32px "DM Sans", sans-serif`;
+      ctx.fillText(`Si attesta con gioia che`, 800, 375);
+
+      const student = (appState.studentName || `Piccolo Esploratore`).trim();
+      ctx.fillStyle = primary;
+      ctx.font = `900 76px "DM Sans", sans-serif`;
+      ctx.fillText(student, 800, 470);
+
+      const cls = (appState.studentClass || `3ª Elementare`).trim();
+      ctx.fillStyle = plum;
+      ctx.font = `600 32px "DM Sans", sans-serif`;
+      ctx.fillText(`della classe ${cls} ha conquistato il titolo di`, 800, 545);
+
+      // Rank pill
+      const rank = getRankTitle();
+      ctx.fillStyle = pinkSoft;
+      ctx.beginPath();
+      if (typeof ctx.roundRect === `function`) {
+        ctx.roundRect(500, 585, 600, 84, 42);
+      } else {
+        ctx.rect(500, 585, 600, 84);
+      }
+      ctx.fill();
+      ctx.fillStyle = plum;
+      ctx.font = `800 40px "DM Sans", sans-serif`;
+      ctx.fillText(rank, 800, 642);
+
+      // Stats summary
+      ctx.fillStyle = secondary;
+      ctx.font = `700 30px "DM Sans", sans-serif`;
+      ctx.fillText(
+        `${appState.learnedIds.length}/30 Animali   ·   ${appState.riddlesSolved.length}/30 Indovinelli   ·   ${appState.memoryWins} Memory   ·   ${appState.score} Punti Stella`,
+        800,
+        760
+      );
+
+      ctx.fillStyle = dusty;
+      ctx.font = `500 24px "DM Sans", sans-serif`;
+      ctx.fillText(`Rilasciato il 30 Novembre 2026 · Laboratorio di Inglese Classe 3ª`, 800, 855);
+
+      const dataUrl = typeof canvas.toDataURL === `function` ? canvas.toDataURL(`image/png`) : ``;
+      const base64 = dataUrl && dataUrl.includes(`,`) ? dataUrl.split(`,`)[1] : ``;
+      if (base64 && window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: base64,
+          contentType: `image/png`,
+          encoding: `base64`,
+          filename: `diploma-piccolo-zoo.png`
+        });
+      }
+
+      const statusEl = document.getElementById(`diploma-status`);
+      if (statusEl) {
+        statusEl.style.color = `var(--positive)`;
+        statusEl.textContent = `Diploma scaricato!`;
+      }
+      playSuccessChime();
+      launchConfetti(80);
+    }
+
+    function handleResetProgress(btn) {
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Tocca di nuovo per azzerare`;
+        setTimeout(() => {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.innerHTML = `<i data-lucide="trash-2" width="18" height="18" aria-hidden="true"></i> Ricomincia da capo`;
+            if (window.lucide) window.lucide.createIcons();
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = `false`;
+      btn.innerHTML = `<i data-lucide="trash-2" width="18" height="18" aria-hidden="true"></i> Ricomincia da capo`;
+      appState = {
+        score: 0,
+        learnedIds: [],
+        riddlesSolved: [],
+        bestStreak: 0,
+        memoryWins: 0,
+        studentName: ``,
+        studentClass: `3ª Elementare`,
+        soundEnabled: appState.soundEnabled
+      };
+      const nameInput = document.getElementById(`student-name`);
+      if (nameInput) nameInput.value = ``;
+      const classInput = document.getElementById(`student-class`);
+      if (classInput) classInput.value = `3ª Elementare`;
+      currentStreak = 0;
+      currentRiddleIdx = 0;
+      dndPlacements = {};
+      updateHubAndDiploma();
+      renderFlashcards();
+      renderQuizQuestion();
+      renderDndWorkspace();
+      restartCurrentMemory();
+      saveAppState();
+      if (window.lucide) window.lucide.createIcons();
+
+      const statusEl = document.getElementById(`diploma-status`);
+      if (statusEl) {
+        statusEl.style.color = `var(--secondary)`;
+        statusEl.textContent = `Progressi azzerati: pronto per una nuova avventura!`;
+      }
+    }
+
+    /* =========================================================================
+       INITIALIZATION
+       ========================================================================= */
+    async function initApp() {
+      // Render decorative mascot & certificate badges
+      const mascotEl = document.getElementById(`mascot-container`);
+      if (mascotEl) mascotEl.innerHTML = getAnimalSvg(`dog`);
+      const certL = document.getElementById(`cert-badge-left`);
+      if (certL) certL.innerHTML = getAnimalSvg(`lion`);
+      const certR = document.getElementById(`cert-badge-right`);
+      if (certR) certR.innerHTML = getAnimalSvg(`butterfly`);
+
+      // Load persisted state if available
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (typeof saved.score === `number`) appState.score = saved.score;
+            if (Array.isArray(saved.learnedIds)) appState.learnedIds = saved.learnedIds;
+            if (Array.isArray(saved.riddlesSolved)) appState.riddlesSolved = saved.riddlesSolved;
+            if (typeof saved.bestStreak === `number`) appState.bestStreak = saved.bestStreak;
+            if (typeof saved.memoryWins === `number`) appState.memoryWins = saved.memoryWins;
+            if (typeof saved.studentName === `string`) appState.studentName = saved.studentName;
+            if (typeof saved.studentClass === `string`) appState.studentClass = saved.studentClass;
+            if (typeof saved.soundEnabled === `boolean`) appState.soundEnabled = saved.soundEnabled;
+          }
+        }
+      } catch (e) {
+        // Ignore load errors
+      }
+
+      const nameInput = document.getElementById(`student-name`);
+      if (nameInput) nameInput.value = appState.studentName;
+      const classInput = document.getElementById(`student-class`);
+      if (classInput) classInput.value = appState.studentClass;
+      const soundLbl = document.getElementById(`sound-toggle-label`);
+      if (soundLbl) soundLbl.textContent = appState.soundEnabled ? `Suoni: Attivi` : `Suoni: Spenti`;
+
+      updateHubAndDiploma();
+      renderFlashcards();
+      renderQuizQuestion();
+      renderDndSetButtons();
+      renderDndWorkspace();
+      restartCurrentMemory();
+
+      if (window.lucide) window.lucide.createIcons();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
